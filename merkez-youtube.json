@@ -1,6 +1,6 @@
 {
- "okunma": "30.11.2026 08:33",
- "toplam": 8,
+ "okunma": "01.12.2026 08:34",
+ "toplam": 19,
  "kanallar": [
   {
    "ad": "Cevheri Güven",
@@ -9,11 +9,11 @@
    "kanalUrl": "https://www.youtube.com/@cevheriguven/videos",
    "videolar": [
     {
-     "baslik": "AKP'NİN PABLO ESCOBAR'I",
-     "url": "https://www.youtube.com/watch?v=6LqqSxdInqg",
-     "zaman": "19 sa. önce yayınlandı",
-     "sure": "47:51",
-     "izlenme": "591 bin görüntüleme"
+     "baslik": "SİİRTLİ NACİ YAKALANDI",
+     "url": "https://www.youtube.com/watch?v=zhJXw-rzfMs",
+     "zaman": "15 sa. önce yayınlandı",
+     "sure": "18:11",
+     "izlenme": "463 bin görüntüleme"
     }
    ]
   },
@@ -24,11 +24,11 @@
    "kanalUrl": "https://www.youtube.com/@AdemYavuzArslanTV/videos",
    "videolar": [
     {
-     "baslik": "KİM KİME BİAT ETTİ ? O FOTOĞRAF NE ANLAMA GELİYOR ?",
-     "url": "https://www.youtube.com/watch?v=R9gx07dHhSA",
-     "zaman": "8 sa. önce yayınlandı",
-     "sure": "43:35",
-     "izlenme": "106 bin görüntüleme"
+     "baslik": "İMAMOĞLU'NUN GİZLİ DİPLOMA OPERASYONU! ÖZGÜR ÖZEL KİMİN KALESİNE GOL ATTI?",
+     "url": "https://www.youtube.com/watch?v=hyTslV6TDus",
+     "zaman": "7 sa. önce yayınlandı",
+     "sure": "1:09:16",
+     "izlenme": "80 bin görüntüleme"
     }
    ]
   },
@@ -39,42 +39,71 @@
    "kanalUrl": "https://www.youtube.com/@TR724/videos",
    "videolar": [
     {
-     "baslik": "Uçurumun kenarında; isyanında haksız mı? Çocukları kim tutacak? | Okuma Zamanı",
-     "url": "https://www.youtube.com/watch?v=xGgmefjF7Ms",
+     "baslik": "Diploma paniği! Fonu kapatacaktı, plan ters tepti | Okyanus Ötesi",
+     "url": "https://www.youtube.com/watch?v=nGUmuSzBxUQ",
      "zaman": "12 sa. önce",
-     "sure": "26:09",
-     "izlenme": "4,9 bin görüntüleme"
+     "sure": "35:13",
+     "izlenme": "31 bin görüntüleme"
+    },
+    {
+     "baslik": "YANDAŞ BİLE DALGA GEÇTİ! [SERBEST ATIŞ]",
+     "url": "https://www.youtube.com/watch?v=NjkwY3_0q98",
+     "zaman": "23 sa. önce",
+     "sure": "12:47",
+     "izlenme": "39 bin görüntüleme"
+    },
+    {
+     "baslik": "Buraya kadar mı? Umut, Bilal'e kaldıysa... Diploma savaşı; Özgür Özel'den acil toplantı | Ajans",
+     "url": "https://www.youtube.com/watch?v=-8lfv5BD_HE",
+     "zaman": "15 sa. önce yayınlandı",
+     "sure": "1:23:56",
+     "izlenme": "29 bin görüntüleme"
+    },
+    {
+     "baslik": "Gürlek'in başı belada; Erdoğan'ı ikna etmiş! | Medyada Bugün",
+     "url": "https://www.youtube.com/watch?v=_x9dHgZqCjA",
+     "zaman": "18 sa. önce yayınlandı",
+     "sure": "1:52:41",
+     "izlenme": "65 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "Turhan Bozkurt",
    "grup": "turkce",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@TurhanBozkurt/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "Londra’dan gece yarısı telefonu! Gizli karar… Yoksa dolar 80’de bile durmaz! | Turhan Bozkurt",
+     "url": "https://www.youtube.com/watch?v=oteqRC2MFtI",
+     "zaman": "12 sa. önce",
+     "sure": "54:32",
+     "izlenme": "162 bin görüntüleme"
+    }
+   ]
   },
   {
    "ad": "Said Sefa",
    "grup": "turkce",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@SaidSefa/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "HAKAN FİDAN BAŞKANLIĞA YÜRÜYOR",
+     "url": "https://www.youtube.com/watch?v=Fyn-aivk0Qk",
+     "zaman": "11 sa. önce yayınlandı",
+     "sure": "44:34",
+     "izlenme": "112 bin görüntüleme"
+    }
+   ]
   },
   {
    "ad": "Deli Haber TV",
    "grup": "turkce",
-   "durum": "okundu",
+   "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@DeliHaberTv/videos",
-   "videolar": [
-    {
-     "baslik": "BAHÇELİ PUSU ATTI! AKP’DE SAVAŞ VAR! FONU KONUŞANLAR SUSTURULUYOR!",
-     "url": "https://www.youtube.com/watch?v=VyQeyLuCkSo",
-     "zaman": "48 dk. önce",
-     "sure": "42:20",
-     "izlenme": "59 görüntüleme"
-    }
-   ]
+   "videolar": []
   },
   {
    "ad": "MC TV",
@@ -90,41 +119,84 @@
    "kanalUrl": "https://www.youtube.com/@medyascope_tv/videos",
    "videolar": [
     {
-     "baslik": "Fon vurgunu: Listeyi kim açıklayacaksa bir an önce açıklasa iyi olacak! | Ruşen Çakır yorumluyor",
-     "url": "https://www.youtube.com/watch?v=UOoyhZ7_E8o",
+     "baslik": "Özgür Özel'in asisti, Ekrem İmamoğlu'nun golü | Ruşen Çakır yorumluyor",
+     "url": "https://www.youtube.com/watch?v=0pADmtM81Hg",
      "zaman": "1 sa. önce",
-     "sure": "14:00",
-     "izlenme": "1,7 bin görüntüleme"
+     "sure": "15:42",
+     "izlenme": "3,4 bin görüntüleme"
     },
     {
-     "baslik": "Masonluk nedir? Türkiye'deki masonlar hakkında bilmedikleriniz | Remzi Sanver anlatıyor",
-     "url": "https://www.youtube.com/watch?v=MezwIt8WTO0",
+     "baslik": "Kırgın, kaygılı ama dirençli bir toplum | Seda Demiralp ve Aykut Öztürk ile söyleşi",
+     "url": "https://www.youtube.com/watch?v=z5HsxUKfM_Q",
+     "zaman": "10 sa. önce",
+     "sure": "30:09",
+     "izlenme": "2,7 bin görüntüleme"
+    },
+    {
+     "baslik": "Kartal'daki Büyük İşçi Mitingi, DİSK'teki ayrışma ve fon vurgununun siyasi faturası | 8. Gün",
+     "url": "https://www.youtube.com/watch?v=2hTytJtFiw0",
      "zaman": "11 sa. önce",
-     "sure": "16:17",
-     "izlenme": "4 bin görüntüleme"
+     "sure": "42:44",
+     "izlenme": "1,8 bin görüntüleme"
     },
     {
-     "baslik": "Özgür Özel, cumhurbaşkanı adayı olarak Mansur Yavaş'ı mı açıklayacak? | Ruşen Çakır yorumluyor",
-     "url": "https://www.youtube.com/watch?v=tpZDDqwfQZ8",
-     "zaman": "20 sa. önce",
-     "sure": "12:54",
-     "izlenme": "46 bin görüntüleme"
+     "baslik": "Fon yolsuzluğu başka suçların perdesi mi? Mehmet Gün yanıtlıyor | Refah İçin Hukuk",
+     "url": "https://www.youtube.com/watch?v=qal07L-piAM",
+     "zaman": "12 sa. önce",
+     "sure": "46:13",
+     "izlenme": "2,6 bin görüntüleme"
     },
     {
-     "baslik": "Kartal Meydanı'nda İşçi Mitingi düzenleniyor #CANLI",
-     "url": "https://www.youtube.com/watch?v=pl7gL01gNtE",
+     "baslik": "Latife Tekin: “Yoksulların kasırgası zamanı tarumar edecek” | Para Gürültüsü | Zeytin Dalı",
+     "url": "https://www.youtube.com/watch?v=SJPOOO4SPFg",
+     "zaman": "15 sa. önce",
+     "sure": "37:23",
+     "izlenme": "3 bin görüntüleme"
+    },
+    {
+     "baslik": "İmamoğlu aday olabilecek mi? | Ruşen Çakır uzman konuklarıyla değerlendiriyor #CANLI",
+     "url": "https://www.youtube.com/watch?v=NQKXYZY2xhY",
+     "zaman": "15 sa. önce yayınlandı",
+     "sure": "57:22",
+     "izlenme": "33 bin görüntüleme"
+    },
+    {
+     "baslik": "Özgür Özel'den kritik açıklama: Hangi mesajları verecek? #CANLI",
+     "url": "https://www.youtube.com/watch?v=I7tiLNARhyQ",
      "zaman": "16 sa. önce yayınlandı",
-     "sure": "1:33:01",
-     "izlenme": "5,2 bin görüntüleme"
+     "sure": "59:52",
+     "izlenme": "11 bin görüntüleme"
+    },
+    {
+     "baslik": "İmamoğlu'nun yeni diploması | Fon krizi bitti mi? | Süreç tıkandı mı? | Hafta Başı #CANLI",
+     "url": "https://www.youtube.com/watch?v=Q13-r-3ifHc",
+     "zaman": "17 sa. önce yayınlandı",
+     "sure": "35:21",
+     "izlenme": "24 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "#ÖZGÜRÜZ",
    "grup": "turkce",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@ozguruzradyo1/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "Cemil Tugay AKP'ye Geçti, 6 Gün Sonra Bakın Hangi Şirket 167 Milyonluk İhaleyi Kaptı!",
+     "url": "https://www.youtube.com/watch?v=zDsJ7yWqbN4",
+     "zaman": "20 sa. önce",
+     "sure": "10:01",
+     "izlenme": "9,1 bin görüntüleme"
+    },
+    {
+     "baslik": "İPTAL Mİ ETTİN? AL SANA YENİ DİPLOMA! Can Dündar ve Erk Acarer ile Bilanço #canlıyayın",
+     "url": "https://www.youtube.com/watch?v=G-o9-Ygp7bM",
+     "zaman": "11 sa. önce yayınlandı",
+     "sure": "35:59",
+     "izlenme": "51 bin görüntüleme"
+    }
+   ]
   },
   {
    "ad": "Görkem Sakınmaz",
@@ -143,91 +215,18 @@
   {
    "ad": "İsa Nurdoğdu",
    "grup": "yapayzeka",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@isanurdogdu/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "Claude Mühendisleri AI Agent Yapmayı Bıraktı! (Yerine Bunu Yapıyorlar)",
+     "url": "https://www.youtube.com/watch?v=wpM7IdjKKYA",
+     "zaman": "14 sa. önce",
+     "sure": "13:05",
+     "izlenme": "43 bin görüntüleme"
+    }
+   ]
   }
  ],
- "gunIci": [
-  {
-   "kanal": "TR724",
-   "baslik": "YANDAŞ BİLE DALGA GEÇTİ! [SERBEST ATIŞ]",
-   "url": "https://www.youtube.com/watch?v=NjkwY3_0q98",
-   "zaman": "3 sa. önce",
-   "sure": "12:47",
-   "izlenme": "13 bin görüntüleme"
-  },
-  {
-   "kanal": "#ÖZGÜRÜZ",
-   "baslik": "Cemil Tugay AKP'ye Geçti, 6 Gün Sonra Bakın Hangi Şirket 167 Milyonluk İhaleyi Kaptı!",
-   "url": "https://www.youtube.com/watch?v=zDsJ7yWqbN4",
-   "zaman": "1 sa. önce",
-   "sure": "10:01",
-   "izlenme": "385 görüntüleme"
-  },
-  {
-   "kanal": "Cevheri Güven",
-   "baslik": "SİİRTLİ NACİ YAKALANDI",
-   "url": "https://www.youtube.com/watch?v=zhJXw-rzfMs",
-   "zaman": "1 sa. önce yayınlandı",
-   "sure": "18:11",
-   "izlenme": "58 bin görüntüleme"
-  },
-  {
-   "kanal": "TR724",
-   "baslik": "Buraya kadar mı? Umut, Bilal'e kaldıysa... Diploma savaşı; Özgür Özel'den acil toplantı | Ajans",
-   "url": "https://www.youtube.com/watch?v=-8lfv5BD_HE",
-   "zaman": "1 sa. önce yayınlandı",
-   "sure": "1:24:12",
-   "izlenme": "15 bin görüntüleme"
-  },
-  {
-   "kanal": "TR724",
-   "baslik": "Gürlek'in başı belada; Erdoğan'ı ikna etmiş! | Medyada Bugün",
-   "url": "https://www.youtube.com/watch?v=_x9dHgZqCjA",
-   "zaman": "5 sa. önce yayınlandı",
-   "sure": "1:52:41",
-   "izlenme": "54 bin görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "Latife Tekin: “Yoksulların kasırgası zamanı tarumar edecek” | Para Gürültüsü | Zeytin Dalı",
-   "url": "https://www.youtube.com/watch?v=SJPOOO4SPFg",
-   "zaman": "2 sa. önce",
-   "sure": "37:23",
-   "izlenme": "204 görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "İmamoğlu aday olabilecek mi? | Ruşen Çakır uzman konuklarıyla değerlendiriyor #CANLI",
-   "url": "https://www.youtube.com/watch?v=NQKXYZY2xhY",
-   "zaman": "2 sa. önce yayınlandı",
-   "sure": "57:22",
-   "izlenme": "15 bin görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "Özgür Özel'den kritik açıklama: Hangi mesajları verecek? #CANLI",
-   "url": "https://www.youtube.com/watch?v=I7tiLNARhyQ",
-   "zaman": "3 sa. önce yayınlandı",
-   "sure": "59:52",
-   "izlenme": "5,5 bin görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "İmamoğlu'nun yeni diploması | Fon krizi bitti mi? | Süreç tıkandı mı? | Hafta Başı #CANLI",
-   "url": "https://www.youtube.com/watch?v=Q13-r-3ifHc",
-   "zaman": "4 sa. önce yayınlandı",
-   "sure": "35:21",
-   "izlenme": "10 bin görüntüleme"
-  },
-  {
-   "kanal": "İsa Nurdoğdu",
-   "baslik": "Claude Mühendisleri AI Agent Yapmayı Bıraktı! (Yerine Bunu Yapıyorlar)",
-   "url": "https://www.youtube.com/watch?v=wpM7IdjKKYA",
-   "zaman": "50 dk. önce",
-   "sure": "13:05",
-   "izlenme": "236 görüntüleme"
-  }
- ]
+ "gunIci": []
 }
