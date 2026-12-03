@@ -1,21 +1,13 @@
 {
- "okunma": "02.12.2026 08:33",
+ "okunma": "03.12.2026 08:39",
  "toplam": 17,
  "kanallar": [
   {
    "ad": "Cevheri Güven",
    "grup": "turkce",
-   "durum": "okundu",
+   "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@cevheriguven/videos",
-   "videolar": [
-    {
-     "baslik": "9 KİLO ALTINI ELDEN VERDİM",
-     "url": "https://www.youtube.com/watch?v=PjZi5tsljHI",
-     "zaman": "11 sa. önce yayınlandı",
-     "sure": "47:56",
-     "izlenme": "387 bin görüntüleme"
-    }
-   ]
+   "videolar": []
   },
   {
    "ad": "Adem Yavuz Arslan",
@@ -24,11 +16,11 @@
    "kanalUrl": "https://www.youtube.com/@AdemYavuzArslanTV/videos",
    "videolar": [
     {
-     "baslik": "ERDOĞAN S-400'LERDEN VAZGEÇTİ! MİLYARLARCA DOLARLIK FATURAYI KİM ÖDEYECEK?",
-     "url": "https://www.youtube.com/watch?v=o2rHt4EE75s",
+     "baslik": "İSRAİL'DEN AL HABERİ !  EKREM'İN DİPLOMASI PANİKLETTİ",
+     "url": "https://www.youtube.com/watch?v=kZ41e5_KkVg",
      "zaman": "8 sa. önce yayınlandı",
-     "sure": "1:01:27",
-     "izlenme": "93 bin görüntüleme"
+     "sure": "54:02",
+     "izlenme": "92 bin görüntüleme"
     }
    ]
   },
@@ -39,32 +31,32 @@
    "kanalUrl": "https://www.youtube.com/@TR724/videos",
    "videolar": [
     {
-     "baslik": "Dokunan yanıyor! Bu işin sonu karanlık... | Ne Yapılabilir?",
-     "url": "https://www.youtube.com/watch?v=rI18r_SXXNU",
-     "zaman": "13 sa. önce",
-     "sure": "49:23",
-     "izlenme": "13 bin görüntüleme"
+     "baslik": "Resmen diz çöktü; yalvarmaktan mecali kalmadı! Trump öyle demedi | Editör Masası",
+     "url": "https://www.youtube.com/watch?v=Xh5kz0ilitA",
+     "zaman": "12 sa. önce",
+     "sure": "1:09:05",
+     "izlenme": "21 bin görüntüleme"
     },
     {
-     "baslik": "DİPLOMA KELLE ALACAK. BİZ BU GOLÜ NASIL YEDİK? [SERBEST ATIŞ]",
-     "url": "https://www.youtube.com/watch?v=g_1Jy2yst7A",
+     "baslik": "TÜRKİYE ŞARTLARIMIZI KABUL ETTİ! TRUMP DUYURDU [SERBEST ATIŞ]",
+     "url": "https://www.youtube.com/watch?v=EGJsCp_hgyg",
      "zaman": "23 sa. önce",
-     "sure": "15:37",
-     "izlenme": "51 bin görüntüleme"
+     "sure": "12:13",
+     "izlenme": "29 bin görüntüleme"
     },
     {
-     "baslik": "Üç ihtimal masada; seçimi bunlar belirleyecek! Diploma hamlesinden sonra uzmanından rejim analizi",
-     "url": "https://www.youtube.com/watch?v=6eu9EKA4TZc",
+     "baslik": "Erdoğan hükmü verdi! Onu öyle bırakmazlar| Ajans",
+     "url": "https://www.youtube.com/watch?v=4vNZriSHQzA",
      "zaman": "15 sa. önce yayınlandı",
-     "sure": "1:23:30",
-     "izlenme": "35 bin görüntüleme"
+     "sure": "1:19:36",
+     "izlenme": "33 bin görüntüleme"
     },
     {
-     "baslik": "Erdoğan'a can simidi; şimdi ne olacak? | Medyada Bugün",
-     "url": "https://www.youtube.com/watch?v=nRWK18U_xIs",
+     "baslik": "Sarayın pes dedirten hesabı; ikinci diploma krizi | Medyada Bugün",
+     "url": "https://www.youtube.com/watch?v=9EJd9am9NLo",
      "zaman": "18 sa. önce yayınlandı",
-     "sure": "1:37:02",
-     "izlenme": "38 bin görüntüleme"
+     "sure": "1:53:32",
+     "izlenme": "35 bin görüntüleme"
     }
    ]
   },
@@ -78,9 +70,17 @@
   {
    "ad": "Said Sefa",
    "grup": "turkce",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@SaidSefa/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "TÜRKİYE'DEN KAÇIRILAN PARALAR",
+     "url": "https://www.youtube.com/watch?v=GNnRyCksVMk",
+     "zaman": "11 sa. önce yayınlandı",
+     "sure": "1:02:33",
+     "izlenme": "84 bin görüntüleme"
+    }
+   ]
   },
   {
    "ad": "Deli Haber TV",
@@ -103,67 +103,60 @@
    "kanalUrl": "https://www.youtube.com/@medyascope_tv/videos",
    "videolar": [
     {
-     "baslik": "İmamoğlu'nun yeni diploması niçin ortalığı bu kadar karıştırdı? | Ruşen Çakır yorumluyor",
-     "url": "https://www.youtube.com/watch?v=hzcHaBID5DQ",
+     "baslik": "İmamoğlu'nun yeni diplomasına karşı topyekûn savaş | Ruşen Çakır yorumluyor",
+     "url": "https://www.youtube.com/watch?v=NidjtkP66f8",
      "zaman": "1 sa. önce",
-     "sure": "15:37",
-     "izlenme": "2,4 bin görüntüleme"
+     "sure": "15:33",
+     "izlenme": "2,6 bin görüntüleme"
     },
     {
-     "baslik": "Yeni diplomadan hareketle YENİ Parti'de Ekrem İmamoğlu faktörü | Feyza Akınerdem anlatıyor",
-     "url": "https://www.youtube.com/watch?v=tw7Q7LXJcaA",
+     "baslik": "Hem dindar hem muhalif olmak: Şule Demirtaş anlatıyor",
+     "url": "https://www.youtube.com/watch?v=qUbcz02clpc",
      "zaman": "10 sa. önce",
-     "sure": "29:18",
-     "izlenme": "24 bin görüntüleme"
+     "sure": "24:16",
+     "izlenme": "3,7 bin görüntüleme"
     },
     {
-     "baslik": "Cumhuriyet Döneminde Türkiye'nin Dış Politikası: Evren Balta ve Serhat Güvenç ile söyleşi",
-     "url": "https://www.youtube.com/watch?v=frwqNh93O4M",
+     "baslik": "Çözüm sürecinde yeni aşama: ABD’nin Ortadoğu politikası ve Türkiye | Ecevit Kılıç | Yeni Arayış",
+     "url": "https://www.youtube.com/watch?v=d6lDreZWsgc",
      "zaman": "11 sa. önce",
-     "sure": "39:16",
-     "izlenme": "2,8 bin görüntüleme"
+     "sure": "46:26",
+     "izlenme": "2,1 bin görüntüleme"
     },
     {
-     "baslik": "Ölü internet teorisi: Yapay zekâ, botlar ve internetin geleceği | Esat Çetin anlatıyor | Netizen",
-     "url": "https://www.youtube.com/watch?v=wOnTserJyiw",
-     "zaman": "12 sa. önce",
-     "sure": "41:08",
-     "izlenme": "1,8 bin görüntüleme"
+     "baslik": "İmamoğlu’nun diploma hamlesi muhalefete ne kazandırdı? | Kemal Can ile 5 Soru 10 Cevap",
+     "url": "https://www.youtube.com/watch?v=ZvBtz9ZnwqQ",
+     "zaman": "13 sa. önce",
+     "sure": "31:43",
+     "izlenme": "10 bin görüntüleme"
     },
     {
-     "baslik": "Meclis Genel Kurulu görüşmeleri devam ediyor #CANLI",
-     "url": "https://www.youtube.com/watch?v=RK1qlWTV1W4",
-     "zaman": "5 dk. önce yayınlandı",
-     "sure": "17:11:04",
-     "izlenme": "41 bin görüntüleme"
+     "baslik": "AKP’den neden istifa etti? | YENİ Parti’ye neden geçti? | Ekrem Baki | Konuşmazsak Olmaz",
+     "url": "https://www.youtube.com/watch?v=LjuokAuX_2s",
+     "zaman": "19 sa. önce",
+     "sure": "32:36",
+     "izlenme": "22 bin görüntüleme"
     },
     {
-     "baslik": "Cumhurbaşkanı Erdoğan, hâkim ve savcı adayları kura töreninde konuşuyor #CANLI",
-     "url": "https://www.youtube.com/watch?v=5xV65Sy-K5Y",
-     "zaman": "17 sa. önce yayınlandı",
-     "sure": "26:01",
+     "baslik": "İspanya'da sol neden kaybetti? | F-35'ler geliyor mu? | İsrail'de belirsizlik sürüyo | Transatlantik",
+     "url": "https://www.youtube.com/watch?v=-spQvEJZYuQ",
+     "zaman": "12 sa. önce yayınlandı",
+     "sure": "40:27",
      "izlenme": "5,7 bin görüntüleme"
     },
     {
-     "baslik": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
-     "url": "https://www.youtube.com/watch?v=L8YpQdyhlmw",
+     "baslik": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
+     "url": "https://www.youtube.com/watch?v=QccGnOS4eOs",
      "zaman": "18 sa. önce yayınlandı",
-     "sure": "43:46",
-     "izlenme": "2,5 bin görüntüleme"
+     "sure": "1:05:29",
+     "izlenme": "7,5 bin görüntüleme"
     },
     {
-     "baslik": "Tuncer Bakırhan, DEM Parti Grup Toplantısı'nda konuşuyor #CANLI",
-     "url": "https://www.youtube.com/watch?v=j9hJAt0fkJg",
-     "zaman": "19 sa. önce yayınlandı",
-     "sure": "50:13",
-     "izlenme": "2,9 bin görüntüleme"
-    },
-    {
-     "baslik": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
-     "url": "https://www.youtube.com/watch?v=gJQDJzq5fHA",
-     "zaman": "19 sa. önce yayınlandı",
-     "sure": "1:26:02",
-     "izlenme": "12 bin görüntüleme"
+     "baslik": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+     "url": "https://www.youtube.com/watch?v=GOy9W-cGKgM",
+     "zaman": "21 sa. önce yayınlandı",
+     "sure": "58:03",
+     "izlenme": "5,6 bin görüntüleme"
     }
    ]
   },
@@ -174,18 +167,11 @@
    "kanalUrl": "https://www.youtube.com/@ozguruzradyo1/videos",
    "videolar": [
     {
-     "baslik": "\"ERDOĞAN'A ŞOK ANKET\" TUZAĞI! Erk Acarer Muhalefetin En Büyük Hatasını İfşa Etti!",
-     "url": "https://www.youtube.com/watch?v=vdIiLyknXaQ",
-     "zaman": "16 sa. önce",
-     "sure": "9:57",
-     "izlenme": "28 bin görüntüleme"
-    },
-    {
-     "baslik": "Can Dündar yorumladı: 2027 büyük değişimlere gebe!",
-     "url": "https://www.youtube.com/watch?v=Fs5UOOufNjw",
-     "zaman": "21 sa. önce",
-     "sure": "2:52",
-     "izlenme": "12 bin görüntüleme"
+     "baslik": "ÖZGÜR ÖZEL'İN BAŞINA BÜYÜK ÇORAP ÖRÜYORLAR! Manisa'daki O Atamanın Sırrı!",
+     "url": "https://www.youtube.com/watch?v=PDZupqQiwcE",
+     "zaman": "19 sa. önce",
+     "sure": "10:34",
+     "izlenme": "16 bin görüntüleme"
     }
    ]
   },
@@ -199,98 +185,33 @@
   {
    "ad": "Muhammed Ogulcan",
    "grup": "yapayzeka",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@MuhammedOgulcan/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "Claude'un Şirketi En Güçlü Yapay Zekasını Kilitledi ! ChatGPT CEO'su 'İNSANLIĞI DAHA ÇOK SEVİYORUM'",
+     "url": "https://www.youtube.com/watch?v=hvGbpZ1TzYk",
+     "zaman": "14 sa. önce",
+     "sure": "12:45",
+     "izlenme": "4,5 bin görüntüleme"
+    }
+   ]
   },
   {
    "ad": "İsa Nurdoğdu",
    "grup": "yapayzeka",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@isanurdogdu/videos",
-   "videolar": []
+   "videolar": [
+    {
+     "baslik": "AI Videoların Neden Amatör Duruyor? (Profesyonellerin 4 Adımlı Sistemi)",
+     "url": "https://www.youtube.com/watch?v=kJ13OAdyltk",
+     "zaman": "22 sa. önce",
+     "sure": "13:53",
+     "izlenme": "1,2 bin görüntüleme"
+    }
+   ]
   }
  ],
- "gunIci": [
-  {
-   "kanal": "TR724",
-   "baslik": "TÜRKİYE ŞARTLARIMIZI KABUL ETTİ! TRUMP DUYURDU [SERBEST ATIŞ]",
-   "url": "https://www.youtube.com/watch?v=EGJsCp_hgyg",
-   "zaman": "4 sa. önce",
-   "sure": "12:13",
-   "izlenme": "9,7 bin görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
-   "url": "https://www.youtube.com/watch?v=GOy9W-cGKgM",
-   "zaman": "1 sa. önce yayınlandı",
-   "sure": "58:50",
-   "izlenme": "3,5 bin görüntüleme"
-  },
-  {
-   "kanal": "#ÖZGÜRÜZ",
-   "baslik": "ÖZGÜR ÖZEL'İN BAŞINA BÜYÜK ÇORAP ÖRÜYORLAR! Manisa'daki O Atamanın Sırrı!",
-   "url": "https://www.youtube.com/watch?v=PDZupqQiwcE",
-   "zaman": "18 dk. önce",
-   "sure": "10:34",
-   "izlenme": "232 görüntüleme"
-  },
-  {
-   "kanal": "İsa Nurdoğdu",
-   "baslik": "AI Videoların Neden Amatör Duruyor? (Profesyonellerin 4 Adımlı Sistemi)",
-   "url": "https://www.youtube.com/watch?v=kJ13OAdyltk",
-   "zaman": "3 sa. önce",
-   "sure": "13:53",
-   "izlenme": "302 görüntüleme"
-  },
-  {
-   "kanal": "TR724",
-   "baslik": "Erdoğan hükmü verdi! Onu öyle bırakmazlar| Ajans",
-   "url": "https://www.youtube.com/watch?v=4vNZriSHQzA",
-   "zaman": "1 sa. önce yayınlandı",
-   "sure": "1:19:36",
-   "izlenme": "14 bin görüntüleme"
-  },
-  {
-   "kanal": "TR724",
-   "baslik": "Sarayın pes dedirten hesabı; ikinci diploma krizi | Medyada Bugün",
-   "url": "https://www.youtube.com/watch?v=9EJd9am9NLo",
-   "zaman": "5 sa. önce yayınlandı",
-   "sure": "1:53:36",
-   "izlenme": "30 bin görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "İmamoğlu’nun diploma hamlesi muhalefete ne kazandırdı? | Kemal Can ile 5 Soru 10 Cevap",
-   "url": "https://www.youtube.com/watch?v=ZvBtz9ZnwqQ",
-   "zaman": "3 dk. önce",
-   "sure": "31:43",
-   "izlenme": "159 görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "AKP’den neden istifa etti? | YENİ Parti’ye neden geçti? | Ekrem Baki | Konuşmazsak Olmaz",
-   "url": "https://www.youtube.com/watch?v=LjuokAuX_2s",
-   "zaman": "6 sa. önce",
-   "sure": "32:36",
-   "izlenme": "12 bin görüntüleme"
-  },
-  {
-   "kanal": "Medyascope TV",
-   "baslik": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
-   "url": "https://www.youtube.com/watch?v=QccGnOS4eOs",
-   "zaman": "5 sa. önce yayınlandı",
-   "sure": "1:05:29",
-   "izlenme": "7,1 bin görüntüleme"
-  },
-  {
-   "kanal": "Muhammed Ogulcan",
-   "baslik": "Claude'un Şirketi En Güçlü Yapay Zekasını Kilitledi ! ChatGPT CEO'su 'İNSANLIĞI DAHA ÇOK SEVİYORUM'",
-   "url": "https://www.youtube.com/watch?v=hvGbpZ1TzYk",
-   "zaman": "58 dk. önce",
-   "sure": "12:45",
-   "izlenme": "174 görüntüleme"
-  }
- ]
+ "gunIci": []
 }
