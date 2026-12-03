@@ -31,5 +31,5 @@
   "seker": {"code": 8,"surum": "1.4.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.seker","ad":"Şeker Defteri","yenilik": "Yeni ayar ekranı ve 7 tema; Canlı sayfa açılışta gelmiyor, üstteki Canlı düğmesiyle açılıyor"},
   "telefon": {"code": 26,"surum": "1.25","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Yeşil arama düğmesi tuşlarla orantılı, ahize küçüldü"},
   "arama": {"code": 33,"surum": "1.2.25","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Yeni ayar ekranı (iOS tarzı) ve 7 tema"},
-  "hesap": {"code": 8,"surum": "1.5.0","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Ailenin ortak ayar ekranı: 7 tema ve yazı boyutu"}
+  "hesap": {"code": 9,"surum": "1.5.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Ortak ayar ekranı aile deposundan; yazı boyutu hatasında çökmez"}
 }
