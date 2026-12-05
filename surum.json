@@ -31,7 +31,7 @@
   "dailyenglish": {"code": 5,"surum": "1.3.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.dailyenglish","ad":"Daily English","yenilik": "İç düzenleme: ortak parçalar ailenin tek, güncel kaynağından; görünüşte değişiklik yok"},
   "seker": {"code": 8,"surum": "1.4.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.seker","ad":"Şeker Defteri","yenilik": "Yeni ayar ekranı ve 7 tema; Canlı sayfa açılışta gelmiyor, üstteki Canlı düğmesiyle açılıyor"},
   "telefon": {"code": 26,"surum": "1.25","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Yeşil arama düğmesi tuşlarla orantılı, ahize küçüldü"},
-  "arama": {"code": 33,"surum": "1.2.25","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Yeni ayar ekranı (iOS tarzı) ve 7 tema"},
+  "arama": {"code": 34,"surum": "1.2.26","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Namaz vakti kartında il seçimi: Ayarlar → Arama → Namaz vakti ili"},
   "hesap": {"code": 9,"surum": "1.5.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Ortak ayar ekranı aile deposundan; yazı boyutu hatasında çökmez"}
 }
 
