@@ -149,5 +149,54 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "Sonraki Adım",
+   "baslik": "Al ile ürün fikri bulup, hepsini sattım. Para kazandım mı?",
+   "url": "https://www.youtube.com/watch?v=o58IlMq7NUM",
+   "zaman": "19 sa. önce",
+   "sure": "24:05",
+   "izlenme": "10 bin görüntüleme"
+  },
+  {
+   "kanal": "Ömer Göçmen",
+   "baslik": "Antigravity Claude'un Yerini Aldı mı? Yapay Zeka ile Animasyon Videosu Yaptım",
+   "url": "https://www.youtube.com/watch?v=lDb5whCaVWc",
+   "zaman": "16 sa. önce",
+   "sure": "10:54",
+   "izlenme": "7,9 bin görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "Bedava Verdikleri Koddan Ayda 509 Bin Dolar: Açık Kaynak Nasıl Para Kazanıyor?",
+   "url": "https://www.youtube.com/watch?v=7Es-9Fo_ffU",
+   "zaman": "13 sa. önce",
+   "sure": "15:52",
+   "izlenme": "4 bin görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "Yapay Zekâ Şifreleri Kırdı mı? Bu Hafta Yapman Gereken 5 Şey",
+   "url": "https://www.youtube.com/watch?v=D-dycIMlzeI",
+   "zaman": "17 sa. önce",
+   "sure": "11:01",
+   "izlenme": "1,4 bin görüntüleme"
+  },
+  {
+   "kanal": "Mevlüt Gür",
+   "baslik": "Claude ile Belge, Sunum, Tablo ve Tanıtım Sayfası Hazırlama (Artifacts) | Claude Dersleri 3",
+   "url": "https://www.youtube.com/watch?v=2-sOddUntLs",
+   "zaman": "23 sa. önce",
+   "sure": "16:14",
+   "izlenme": "37 görüntüleme"
+  },
+  {
+   "kanal": "Yahya Khan",
+   "baslik": "I Found Mars on Earth! 🇧🇴 | Story 214 | Solo Motorcycle Adventure",
+   "url": "https://www.youtube.com/watch?v=EaSPDB1CzVE",
+   "zaman": "17 sa. önce",
+   "sure": "34:49",
+   "izlenme": "63 bin görüntüleme"
+  }
+ ]
 }
