@@ -3,7 +3,7 @@
   "merkez": {"code": 38,"surum": "1.1.29","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.merkez","ad": "IdeaBox","yenilik": "Sekmeler üstte, simgeler büyük"},
   "vakitmektup": {"code": 22,"surum": "1.1.6","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.vakitmektup","ad":"Vakit","yenilik": "Yeni ayar ekranı (sağ üstte ⚙️) ve 7 tema"},
   "fotograf": {"code": 26,"surum": "2.1.2-telefon.26","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.fotograf","ad":"Galeri","yenilik": "Seçim çubuğu ve Seç düğmesi üstte"},
-  "dosya": {"code": 19,"surum": "1.2.9","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.dosya","ad":"Dosyalar","yenilik": "Seçim ve yapıştırma çubuğu üstte"},
+  "dosya": {"code": 21,"surum": "1.2.11","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.dosya","ad":"Dosyalar","yenilik": "Menü Ayarlar içinde, açılış Ana Ekran"},
   "adim": {"code": 16,"surum": "1.0.13","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.adim","ad":"Adım","yenilik": "Sekmeler (Bugün, Hafta, Geçmiş) artık üstte"},
   "baslatici": {"code": 41,"surum": "0.3.0-cafer.38","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.baslatici","ad":"Başlatıcı","yenilik": "Çökme kaydı ailenin ortak deposundan; son kayıt saklanır"},
   "saat": {"code": 45,"surum": "2.5.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.saat","ad":"Alarmlar","yenilik": "Hatırlatıcıda Ertele 10 dk"},
