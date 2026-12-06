@@ -767,5 +767,22 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "Cevheri Güven",
+   "baslik": "SEÇİM: MASADA ÜÇ TARİH ÜÇ PLAN",
+   "url": "https://www.youtube.com/watch?v=GQpzM_twpgI",
+   "zaman": "9 dk. önce yayınlandı",
+   "sure": "52:56",
+   "izlenme": "31 bin görüntüleme"
+  },
+  {
+   "kanal": "Görkem Sakınmaz",
+   "baslik": "GELECEĞİN MESLEKLERİ 2032",
+   "url": "https://www.youtube.com/watch?v=cbHq5HUMNf4",
+   "zaman": "3 sa. önce",
+   "sure": "9:26",
+   "izlenme": "293 görüntüleme"
+  }
+ ]
 }
