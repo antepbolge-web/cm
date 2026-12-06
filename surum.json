@@ -30,7 +30,7 @@
   "kilit": {"code": 26,"surum": "1.2.5","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.kilit","ad":"Kilit","yenilik": "Ailenin ortak ayar ekranı ve 7 tema"},
   "dailyenglish": {"code": 7,"surum": "1.5.0","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.dailyenglish","ad":"Daily English","yenilik": "Yakalanan sekmesi: Chrome\u0027da yakaladığınız kelimeler telefonda"},
   "seker": {"code": 9,"surum": "1.4.2","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.seker","ad":"Şeker Defteri","yenilik": "Kayıt düğmeleri (+ Ölçüm, + Öğün, + İnsülin) artık üstte"},
-  "telefon": {"code": 42,"surum": "1.41","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Son Aramalar fotoğrafları beklemeden gelir"},
+  "telefon": {"code": 44,"surum": "1.43","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Son Aramalar\u0027da gün başlıkları, adlar tam görünür; özet yazıları büyüdü; Kişiler beklemeden dolar"},
   "arama": {"code": 34,"surum": "1.2.26","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Namaz vakti kartında il seçimi: Ayarlar → Arama → Namaz vakti ili"},
   "hesap": {"code": 10,"surum": "1.5.2","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Yeni tuş düzeni ve görünüm"}
 }
