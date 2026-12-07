@@ -769,5 +769,22 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "TR724",
+   "baslik": "GECE 1'DE ARAYIP ÇAĞIRIYOR! SARAY'DA KİRLİ PAZARLIKLAR... [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=zo5n3QUWHKg",
+   "zaman": "3 sa. önce",
+   "sure": "9:12",
+   "izlenme": "8,4 bin görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "Anthropic Artık Ajana Gerek Yok Diyor (Hemen BunuYap)",
+   "url": "https://www.youtube.com/watch?v=f_WkV-DFtS4",
+   "zaman": "23 dk. önce",
+   "sure": "17:24",
+   "izlenme": "81 görüntüleme"
+  }
+ ]
 }
