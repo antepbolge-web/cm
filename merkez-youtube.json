@@ -1,114 +1,107 @@
 {
- "okunma": "06.12.2026 08:38",
- "toplam": 6,
+ "okunma": "07.12.2026 08:38",
+ "toplam": 9,
  "kanallar": [
   {
    "ad": "Cevheri Güven",
    "grup": "turkce",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@cevheriguven/videos",
-   "videolar": [],
+   "videolar": [
+    {
+     "baslik": "SEÇİM: MASADA ÜÇ TARİH ÜÇ PLAN",
+     "url": "https://www.youtube.com/watch?v=GQpzM_twpgI",
+     "zaman": "19 sa. önce yayınlandı",
+     "sure": "52:56",
+     "izlenme": "397 bin görüntüleme"
+    }
+   ],
    "hafta": [
     {
      "baslik": "SAVAŞSIZ ŞEHİTLER ve BAKKAL TAYYİP",
      "url": "https://www.youtube.com/watch?v=qSgPjaQbEmg",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "26:06",
-     "izlenme": "305 bin görüntüleme"
+     "izlenme": "337 bin görüntüleme"
     },
     {
      "baslik": "SİİRTLİ NACİ SON DURUM",
      "url": "https://www.youtube.com/watch?v=iI4TcuMgLFw",
-     "zaman": "2 gün önce yayınlandı",
+     "zaman": "3 gün önce yayınlandı",
      "sure": "55:05",
-     "izlenme": "520 bin görüntüleme"
+     "izlenme": "551 bin görüntüleme"
     },
     {
      "baslik": "9 KİLO ALTINI ELDEN VERDİM",
      "url": "https://www.youtube.com/watch?v=PjZi5tsljHI",
-     "zaman": "4 gün önce yayınlandı",
+     "zaman": "5 gün önce yayınlandı",
      "sure": "47:56",
-     "izlenme": "717 bin görüntüleme"
+     "izlenme": "739 bin görüntüleme"
     },
     {
      "baslik": "SİİRTLİ NACİ YAKALANDI",
      "url": "https://www.youtube.com/watch?v=zhJXw-rzfMs",
-     "zaman": "5 gün önce yayınlandı",
-     "sure": "18:11",
-     "izlenme": "983 bin görüntüleme"
-    },
-    {
-     "baslik": "AKP'NİN PABLO ESCOBAR'I",
-     "url": "https://www.youtube.com/watch?v=6LqqSxdInqg",
      "zaman": "6 gün önce yayınlandı",
-     "sure": "47:51",
-     "izlenme": "875 bin görüntüleme"
+     "sure": "18:11",
+     "izlenme": "1 milyon görüntüleme"
     }
    ]
   },
   {
    "ad": "Adem Yavuz Arslan",
    "grup": "turkce",
-   "durum": "okundu",
+   "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@AdemYavuzArslanTV/videos",
-   "videolar": [
-    {
-     "baslik": "İKİ FOTOĞRAF İKİ TÜRKİYE; LÜKS VE VURGUN, TAŞMIŞ CEZAEVLERİ",
-     "url": "https://www.youtube.com/watch?v=0JH77c6eSSw",
-     "zaman": "8 sa. önce yayınlandı",
-     "sure": "58:01",
-     "izlenme": "61 bin görüntüleme"
-    }
-   ],
+   "videolar": [],
    "hafta": [
     {
      "baslik": "İMAMOĞLU'NUN DİPLOMASI ERDOĞAN'I ZORLUYOR. HARVARD'DA AYNISINI YAPIYOR",
      "url": "https://www.youtube.com/watch?v=k5pWs7AQ5EI",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "16:22",
-     "izlenme": "188 bin görüntüleme"
+     "izlenme": "225 bin görüntüleme"
+    },
+    {
+     "baslik": "İKİ FOTOĞRAF İKİ TÜRKİYE; LÜKS VE VURGUN, TAŞMIŞ CEZAEVLERİ",
+     "url": "https://www.youtube.com/watch?v=0JH77c6eSSw",
+     "zaman": "1 gün önce yayınlandı",
+     "sure": "58:01",
+     "izlenme": "101 bin görüntüleme"
     },
     {
      "baslik": "ÖDEDİK YALANINI AKP'Lİ BAKAN ÇÖKERTTİ  HAKAN FİDAN'A YERİNİ BİL UYARISI",
      "url": "https://www.youtube.com/watch?v=gRA1mGoKf_I",
-     "zaman": "1 gün önce yayınlandı",
+     "zaman": "2 gün önce yayınlandı",
      "sure": "30:44",
-     "izlenme": "75 bin görüntüleme"
+     "izlenme": "81 bin görüntüleme"
     },
     {
      "baslik": "AMAN ERDOĞAN DUYMASIN, SONRA..",
      "url": "https://www.youtube.com/watch?v=J-6zmw_3udY",
-     "zaman": "2 gün önce yayınlandı",
+     "zaman": "3 gün önce yayınlandı",
      "sure": "57:23",
-     "izlenme": "86 bin görüntüleme"
+     "izlenme": "87 bin görüntüleme"
     },
     {
      "baslik": "İSRAİL'DEN AL HABERİ !  EKREM'İN DİPLOMASI PANİKLETTİ",
      "url": "https://www.youtube.com/watch?v=kZ41e5_KkVg",
-     "zaman": "3 gün önce yayınlandı",
+     "zaman": "4 gün önce yayınlandı",
      "sure": "54:02",
-     "izlenme": "133 bin görüntüleme"
+     "izlenme": "136 bin görüntüleme"
     },
     {
      "baslik": "ERDOĞAN S-400'LERDEN VAZGEÇTİ! MİLYARLARCA DOLARLIK FATURAYI KİM ÖDEYECEK?",
      "url": "https://www.youtube.com/watch?v=o2rHt4EE75s",
-     "zaman": "4 gün önce yayınlandı",
+     "zaman": "5 gün önce yayınlandı",
      "sure": "1:01:27",
-     "izlenme": "186 bin görüntüleme"
+     "izlenme": "187 bin görüntüleme"
     },
     {
      "baslik": "İMAMOĞLU'NUN GİZLİ DİPLOMA OPERASYONU! ÖZGÜR ÖZEL KİMİN KALESİNE GOL ATTI?",
      "url": "https://www.youtube.com/watch?v=hyTslV6TDus",
-     "zaman": "5 gün önce yayınlandı",
+     "zaman": "6 gün önce yayınlandı",
      "sure": "1:09:16",
      "izlenme": "112 bin görüntüleme"
-    },
-    {
-     "baslik": "KİM KİME BİAT ETTİ ? O FOTOĞRAF NE ANLAMA GELİYOR ?",
-     "url": "https://www.youtube.com/watch?v=R9gx07dHhSA",
-     "zaman": "6 gün önce yayınlandı",
-     "sure": "43:35",
-     "izlenme": "163 bin görüntüleme"
     }
    ]
   },
@@ -119,158 +112,158 @@
    "kanalUrl": "https://www.youtube.com/@TR724/videos",
    "videolar": [
     {
-     "baslik": "Çöküyor! Fatura uyutmuyor... The Economist sinyali verdi | Kum Saati",
-     "url": "https://www.youtube.com/watch?v=07xrYHXtuAY",
+     "baslik": "Nedensiz kötülük; zorla olur mu? Ya devlet ele geçirirse... | Okuma Zamanı",
+     "url": "https://www.youtube.com/watch?v=cApl6axZDXo",
      "zaman": "12 sa. önce",
-     "sure": "1:22:39",
-     "izlenme": "79 bin görüntüleme"
+     "sure": "33:03",
+     "izlenme": "8,1 bin görüntüleme"
     }
    ],
    "hafta": [
     {
+     "baslik": "Çöküyor! Fatura uyutmuyor... The Economist sinyali verdi | Kum Saati",
+     "url": "https://www.youtube.com/watch?v=07xrYHXtuAY",
+     "zaman": "1 gün önce",
+     "sure": "1:22:39",
+     "izlenme": "111 bin görüntüleme"
+    },
+    {
      "baslik": "Büyük kırılma kapıda; 2027 için şok uyarı!  Türkiye hazırlıksız! | Parametre",
      "url": "https://www.youtube.com/watch?v=oYTQz6-WKa4",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "49:52",
-     "izlenme": "44 bin görüntüleme"
+     "izlenme": "50 bin görüntüleme"
     },
     {
      "baslik": "BİR YALAN DAHA ORTAYA ÇIKTI [SERBEST ATIŞ]",
      "url": "https://www.youtube.com/watch?v=-wbvCo5hMVg",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "8:42",
      "izlenme": "32 bin görüntüleme"
     },
     {
      "baslik": "Kağıttan kaplanmış paniği; pırpırlı o uçak sarayın bahçesine mi indi? | Çıkış Yolu",
      "url": "https://www.youtube.com/watch?v=q2IS-LJwaVE",
-     "zaman": "2 gün önce",
+     "zaman": "3 gün önce",
      "sure": "36:02",
-     "izlenme": "78 bin görüntüleme"
+     "izlenme": "81 bin görüntüleme"
     },
     {
      "baslik": "DİPLOMA AYARLARINI BOZDU! PTT'YE İMAMOĞLU TALİMATI[SERBEST ATIŞ]",
      "url": "https://www.youtube.com/watch?v=PQ2QlOQVoPI",
-     "zaman": "2 gün önce",
+     "zaman": "3 gün önce",
      "sure": "11:37",
      "izlenme": "44 bin görüntüleme"
     },
     {
      "baslik": "Erdoğan diz çöktü; yalvarmaktan mecali kalmadı! Trump öyle demedi | Editör Masası",
      "url": "https://www.youtube.com/watch?v=Xh5kz0ilitA",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "1:09:05",
-     "izlenme": "68 bin görüntüleme"
+     "izlenme": "70 bin görüntüleme"
     },
     {
      "baslik": "TÜRKİYE ŞARTLARIMIZI KABUL ETTİ! TRUMP DUYURDU [SERBEST ATIŞ]",
      "url": "https://www.youtube.com/watch?v=EGJsCp_hgyg",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "12:13",
      "izlenme": "31 bin görüntüleme"
     },
     {
      "baslik": "Dokunan yanıyor! Bu işin sonu karanlık... | Ne Yapılabilir?",
      "url": "https://www.youtube.com/watch?v=rI18r_SXXNU",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "49:23",
      "izlenme": "16 bin görüntüleme"
     },
     {
      "baslik": "DİPLOMA KELLE ALACAK. BİZ BU GOLÜ NASIL YEDİK? [SERBEST ATIŞ]",
      "url": "https://www.youtube.com/watch?v=g_1Jy2yst7A",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "15:37",
-     "izlenme": "58 bin görüntüleme"
+     "izlenme": "59 bin görüntüleme"
     },
     {
      "baslik": "Diploma paniği! Fonu kapatacaktı, plan ters tepti | Okyanus Ötesi",
      "url": "https://www.youtube.com/watch?v=nGUmuSzBxUQ",
-     "zaman": "5 gün önce",
+     "zaman": "6 gün önce",
      "sure": "35:13",
-     "izlenme": "52 bin görüntüleme"
+     "izlenme": "53 bin görüntüleme"
     },
     {
      "baslik": "YANDAŞ BİLE DALGA GEÇTİ! [SERBEST ATIŞ]",
      "url": "https://www.youtube.com/watch?v=NjkwY3_0q98",
-     "zaman": "5 gün önce",
+     "zaman": "6 gün önce",
      "sure": "12:47",
      "izlenme": "41 bin görüntüleme"
     },
     {
-     "baslik": "Uçurumun kenarında; isyanında haksız mı? Çocukları kim tutacak? | Okuma Zamanı",
-     "url": "https://www.youtube.com/watch?v=xGgmefjF7Ms",
-     "zaman": "6 gün önce",
-     "sure": "26:09",
-     "izlenme": "9,9 bin görüntüleme"
-    },
-    {
      "baslik": "Karşı devrim çıkışı; parlamenter sistem hayal mi? Financial Times'a yazdı: Son söz halkın! | Ajans",
      "url": "https://www.youtube.com/watch?v=hIqiAodWvMc",
-     "zaman": "1 gün önce yayınlandı",
+     "zaman": "2 gün önce yayınlandı",
      "sure": "1:44:16",
-     "izlenme": "33 bin görüntüleme"
+     "izlenme": "35 bin görüntüleme"
     },
     {
      "baslik": "TRT'de Hakan Fidan'a ayar! Teşkilat Başkanı eski Başkanı araştırıyor | Medyada Bugün",
      "url": "https://www.youtube.com/watch?v=dJXoFmrTKHA",
-     "zaman": "1 gün önce yayınlandı",
+     "zaman": "2 gün önce yayınlandı",
      "sure": "55:06",
      "izlenme": "23 bin görüntüleme"
     },
     {
      "baslik": "Belçika'ya 19 soru; ilişkiler askıda | Ertuğrul Günay, Ajans",
      "url": "https://www.youtube.com/watch?v=ZwCHpaU92L8",
-     "zaman": "2 gün önce yayınlandı",
+     "zaman": "3 gün önce yayınlandı",
      "sure": "1:26:29",
-     "izlenme": "39 bin görüntüleme"
+     "izlenme": "40 bin görüntüleme"
     },
     {
      "baslik": "Erdoğan'a zor sorular; Twitter'da mesaj düellosu | Medyada Bugün",
      "url": "https://www.youtube.com/watch?v=d4omT4FrCRw",
-     "zaman": "2 gün önce yayınlandı",
+     "zaman": "3 gün önce yayınlandı",
      "sure": "1:32:04",
      "izlenme": "27 bin görüntüleme"
     },
     {
      "baslik": "Erdoğan hükmü verdi! Onu öyle bırakmazlar| Ajans",
      "url": "https://www.youtube.com/watch?v=4vNZriSHQzA",
-     "zaman": "3 gün önce yayınlandı",
+     "zaman": "4 gün önce yayınlandı",
      "sure": "1:19:36",
-     "izlenme": "35 bin görüntüleme"
+     "izlenme": "36 bin görüntüleme"
     },
     {
      "baslik": "Sarayın pes dedirten hesabı; ikinci diploma krizi | Medyada Bugün",
      "url": "https://www.youtube.com/watch?v=9EJd9am9NLo",
-     "zaman": "3 gün önce yayınlandı",
+     "zaman": "4 gün önce yayınlandı",
      "sure": "1:53:32",
      "izlenme": "35 bin görüntüleme"
     },
     {
      "baslik": "Üç ihtimal masada; seçimi bunlar belirleyecek! Diploma hamlesinden sonra uzmanından rejim analizi",
      "url": "https://www.youtube.com/watch?v=6eu9EKA4TZc",
-     "zaman": "4 gün önce yayınlandı",
+     "zaman": "5 gün önce yayınlandı",
      "sure": "1:23:30",
-     "izlenme": "40 bin görüntüleme"
+     "izlenme": "41 bin görüntüleme"
     },
     {
      "baslik": "Erdoğan'a can simidi; şimdi ne olacak? | Medyada Bugün",
      "url": "https://www.youtube.com/watch?v=nRWK18U_xIs",
-     "zaman": "4 gün önce yayınlandı",
+     "zaman": "5 gün önce yayınlandı",
      "sure": "1:37:02",
      "izlenme": "40 bin görüntüleme"
     },
     {
      "baslik": "Buraya kadar mı? Umut, Bilal'e kaldıysa... Diploma savaşı; Özgür Özel'den acil toplantı | Ajans",
      "url": "https://www.youtube.com/watch?v=-8lfv5BD_HE",
-     "zaman": "5 gün önce yayınlandı",
+     "zaman": "6 gün önce yayınlandı",
      "sure": "1:23:56",
      "izlenme": "31 bin görüntüleme"
     },
     {
      "baslik": "Gürlek'in başı belada; Erdoğan'ı ikna etmiş! | Medyada Bugün",
      "url": "https://www.youtube.com/watch?v=_x9dHgZqCjA",
-     "zaman": "5 gün önce yayınlandı",
+     "zaman": "6 gün önce yayınlandı",
      "sure": "1:52:41",
      "izlenme": "71 bin görüntüleme"
     }
@@ -286,46 +279,54 @@
     {
      "baslik": "Fırtınalar kopuyor! İş Bankası’na ve Ziraat’e şok! Koç’tan büyük bir satış daha! | Turhan Bozkurt",
      "url": "https://www.youtube.com/watch?v=4HCTQWCWVpI",
-     "zaman": "2 gün önce",
+     "zaman": "3 gün önce",
      "sure": "53:06",
-     "izlenme": "228 bin görüntüleme"
+     "izlenme": "252 bin görüntüleme"
     },
     {
      "baslik": "Londra’dan gece yarısı telefonu! Gizli karar… Artık dolar 80’de bile durmaz! | Turhan Bozkurt",
      "url": "https://www.youtube.com/watch?v=oteqRC2MFtI",
-     "zaman": "5 gün önce",
+     "zaman": "6 gün önce",
      "sure": "54:32",
-     "izlenme": "323 bin görüntüleme"
+     "izlenme": "326 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "Said Sefa",
    "grup": "turkce",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@SaidSefa/videos",
-   "videolar": [],
+   "videolar": [
+    {
+     "baslik": "Dış Güçler Yayını Bastı",
+     "url": "https://www.youtube.com/watch?v=8W61QxjUyjQ",
+     "zaman": "14 sa. önce",
+     "sure": "1:09",
+     "izlenme": "55 bin görüntüleme"
+    }
+   ],
    "hafta": [
     {
      "baslik": "BİLAL ERDOĞAN'IN İNTİKAMI",
      "url": "https://www.youtube.com/watch?v=F9mMFagkVO8",
-     "zaman": "1 gün önce yayınlandı",
+     "zaman": "2 gün önce yayınlandı",
      "sure": "1:01:44",
-     "izlenme": "216 bin görüntüleme"
+     "izlenme": "244 bin görüntüleme"
     },
     {
      "baslik": "TÜRKİYE'DEN KAÇIRILAN PARALAR",
      "url": "https://www.youtube.com/watch?v=GNnRyCksVMk",
-     "zaman": "3 gün önce yayınlandı",
+     "zaman": "4 gün önce yayınlandı",
      "sure": "1:02:33",
-     "izlenme": "131 bin görüntüleme"
+     "izlenme": "134 bin görüntüleme"
     },
     {
      "baslik": "HAKAN FİDAN BAŞKANLIĞA YÜRÜYOR",
      "url": "https://www.youtube.com/watch?v=Fyn-aivk0Qk",
-     "zaman": "5 gün önce yayınlandı",
+     "zaman": "6 gün önce yayınlandı",
      "sure": "44:34",
-     "izlenme": "165 bin görüntüleme"
+     "izlenme": "166 bin görüntüleme"
     }
    ]
   },
@@ -335,15 +336,7 @@
    "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@DeliHaberTv/videos",
    "videolar": [],
-   "hafta": [
-    {
-     "baslik": "BAHÇELİ PUSU ATTI! AKP’DE SAVAŞ VAR! FONU KONUŞANLAR SUSTURULUYOR!",
-     "url": "https://www.youtube.com/watch?v=VyQeyLuCkSo",
-     "zaman": "6 gün önce",
-     "sure": "42:20",
-     "izlenme": "2,8 bin görüntüleme"
-    }
-   ]
+   "hafta": []
   },
   {
    "ad": "MC TV",
@@ -356,9 +349,17 @@
   {
    "ad": "Görkem Sakınmaz",
    "grup": "yapayzeka",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@Gorkem.Sakinmaz/videos",
-   "videolar": [],
+   "videolar": [
+    {
+     "baslik": "GELECEĞİN MESLEKLERİ 2032",
+     "url": "https://www.youtube.com/watch?v=cbHq5HUMNf4",
+     "zaman": "23 sa. önce",
+     "sure": "9:26",
+     "izlenme": "3,1 bin görüntüleme"
+    }
+   ],
    "hafta": []
   },
   {
@@ -368,32 +369,39 @@
    "kanalUrl": "https://www.youtube.com/@MuhammedOgulcan/videos",
    "videolar": [
     {
-     "baslik": "Bana 19 Dakika Ver, Seni Claude'da Aşırı İyi Yapayım !",
-     "url": "https://www.youtube.com/watch?v=DryKJt5FFN8",
+     "baslik": "Claude Code'un Yeni Gizli Modu ! Daha Az Maliyet, Daha Çok İş ! (7 Dakikada Öğren)",
+     "url": "https://www.youtube.com/watch?v=UKdKEYf_Xhc",
      "zaman": "13 sa. önce",
-     "sure": "19:15",
-     "izlenme": "9 bin görüntüleme"
+     "sure": "7:36",
+     "izlenme": "4,3 bin görüntüleme"
     }
    ],
    "hafta": [
     {
+     "baslik": "Bana 19 Dakika Ver, Seni Claude'da Aşırı İyi Yapayım !",
+     "url": "https://www.youtube.com/watch?v=DryKJt5FFN8",
+     "zaman": "1 gün önce",
+     "sure": "19:15",
+     "izlenme": "19 bin görüntüleme"
+    },
+    {
      "baslik": "Şu Anda BÜYÜK İlgi Gören 7 ÜCRETSİZ Yapay Zeka GitHub Reposu !",
      "url": "https://www.youtube.com/watch?v=Kmxew7zCy2c",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "9:26",
-     "izlenme": "6,2 bin görüntüleme"
+     "izlenme": "7,5 bin görüntüleme"
     },
     {
      "baslik": "İnternette Kimsenin Bilmediği 17 GitHub Projesi (2027)",
      "url": "https://www.youtube.com/watch?v=xhcUcvRCZF4",
-     "zaman": "2 gün önce",
+     "zaman": "3 gün önce",
      "sure": "10:07",
-     "izlenme": "16 bin görüntüleme"
+     "izlenme": "20 bin görüntüleme"
     },
     {
      "baslik": "Claude'un Şirketi En Güçlü Yapay Zekasını Kilitledi ! ChatGPT CEO'su 'İNSANLIĞI DAHA ÇOK SEVİYORUM'",
      "url": "https://www.youtube.com/watch?v=hvGbpZ1TzYk",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "12:45",
      "izlenme": "12 bin görüntüleme"
     }
@@ -409,23 +417,23 @@
     {
      "baslik": "235.000 Kişinin Claude Kullanımı İncelendi: En İyi %1 Neyi Farklı Yapıyor?",
      "url": "https://www.youtube.com/watch?v=Pi-TiBNrGNg",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "15:31",
-     "izlenme": "35 bin görüntüleme"
+     "izlenme": "44 bin görüntüleme"
     },
     {
      "baslik": "AI Videoların Neden Amatör Duruyor? (Profesyonellerin 4 Adımlı Sistemi)",
      "url": "https://www.youtube.com/watch?v=kJ13OAdyltk",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "13:53",
-     "izlenme": "1,7 bin görüntüleme"
+     "izlenme": "1,8 bin görüntüleme"
     },
     {
      "baslik": "Claude Mühendisleri AI Agent Yapmayı Bıraktı! (Yerine Bunu Yapıyorlar)",
      "url": "https://www.youtube.com/watch?v=wpM7IdjKKYA",
-     "zaman": "5 gün önce",
+     "zaman": "6 gün önce",
      "sure": "13:05",
-     "izlenme": "112 bin görüntüleme"
+     "izlenme": "120 bin görüntüleme"
     }
    ]
   },
@@ -439,60 +447,61 @@
     {
      "baslik": "Al ile ürün fikri bulup, hepsini sattım. Para kazandım mı?",
      "url": "https://www.youtube.com/watch?v=o58IlMq7NUM",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "24:05",
-     "izlenme": "19 bin görüntüleme"
+     "izlenme": "47 bin görüntüleme"
     },
     {
      "baslik": "Yapay zekayı en iyi kullananların 6 alışkanlığı (Claude araştırması)",
      "url": "https://www.youtube.com/watch?v=OyMVjMczsBQ",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "20:22",
-     "izlenme": "13 bin görüntüleme"
+     "izlenme": "15 bin görüntüleme"
     },
     {
      "baslik": "Amazon Ergo AI Geldi | Claude Frenledi | Yılın Kelimesi: SlopAGANDA",
      "url": "https://www.youtube.com/watch?v=ZiJjusLsV80",
-     "zaman": "3 gün önce yayınlandı",
+     "zaman": "4 gün önce yayınlandı",
      "sure": "1:52:15",
-     "izlenme": "7,7 bin görüntüleme"
+     "izlenme": "7,9 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "Ömer Göçmen",
    "grup": "yapayzeka",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@omergcmen/videos",
-   "videolar": [],
+   "videolar": [
+    {
+     "baslik": "%90 Bu Modu Kullanıyorum: Antigravity Neon Orchestrator ile Token Limitini Düşür",
+     "url": "https://www.youtube.com/watch?v=iptDgeH_P00",
+     "zaman": "15 sa. önce",
+     "sure": "9:42",
+     "izlenme": "4,7 bin görüntüleme"
+    }
+   ],
    "hafta": [
     {
-     "baslik": "Antigravity + Gemini 4 Neon ile Viral Tarih Shorts'u Yaptım (Ücretsiz Araçlar)",
+     "baslik": "Antigravity Claude'un Yerini Aldı mı? Yapay Zeka ile Animasyon Videosu Yaptım",
      "url": "https://www.youtube.com/watch?v=lDb5whCaVWc",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "10:54",
-     "izlenme": "11 bin görüntüleme"
+     "izlenme": "13 bin görüntüleme"
     },
     {
      "baslik": "Gördüğüm En F/P Video Modeli: Peki Nerelerde Çok İyi? | MAGI-2 ile Video Yapma",
      "url": "https://www.youtube.com/watch?v=0mpMC8EZaGM",
-     "zaman": "2 gün önce",
+     "zaman": "3 gün önce",
      "sure": "9:49",
-     "izlenme": "1,9 bin görüntüleme"
+     "izlenme": "2 bin görüntüleme"
     },
     {
      "baslik": "Antigravity ile 10 Dakikada İlk Yapay Zeka Ajanını Kur: Yapay Zeka Ajanı Nasıl Kurulur?",
      "url": "https://www.youtube.com/watch?v=7gJ588OLwi4",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "15:14",
      "izlenme": "14 bin görüntüleme"
-    },
-    {
-     "baslik": "Claude'un Bu Özelliğini Hemen Öğren: Her Yapıt Artık Masaüstü Uygulaması",
-     "url": "https://www.youtube.com/watch?v=9c2Zm_vq0OU",
-     "zaman": "6 gün önce",
-     "sure": "10:20",
-     "izlenme": "10 bin görüntüleme"
     }
    ]
   },
@@ -506,28 +515,28 @@
     {
      "baslik": "Bedava Verdikleri Koddan Ayda 509 Bin Dolar: Açık Kaynak Nasıl Para Kazanıyor?",
      "url": "https://www.youtube.com/watch?v=7Es-9Fo_ffU",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "15:52",
-     "izlenme": "7 bin görüntüleme"
+     "izlenme": "8,5 bin görüntüleme"
     },
     {
      "baslik": "Yapay Zekâ Şifreleri Kırdı mı? Bu Hafta Yapman Gereken 5 Şey",
      "url": "https://www.youtube.com/watch?v=D-dycIMlzeI",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "11:01",
-     "izlenme": "1,8 bin görüntüleme"
+     "izlenme": "1,9 bin görüntüleme"
     },
     {
      "baslik": "Ben Uyurken Çalışan Claude Ekibi: Bir Şef, Üç Yardımcı (Adım Adım)",
      "url": "https://www.youtube.com/watch?v=8bw06R8P9HM",
-     "zaman": "2 gün önce",
+     "zaman": "3 gün önce",
      "sure": "11:03",
      "izlenme": "1,6 bin görüntüleme"
     },
     {
      "baslik": "Anthropic 1.000 Startup'ı Bitirdi: Bilmen Gereken Her Şey",
      "url": "https://www.youtube.com/watch?v=J_A2DGwEIMY",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "7:47",
      "izlenme": "4,2 bin görüntüleme"
     }
@@ -536,51 +545,52 @@
   {
    "ad": "Mevlüt Gür",
    "grup": "yapayzeka",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@sellerwithai/videos",
-   "videolar": [],
+   "videolar": [
+    {
+     "baslik": "Claude Skills Nedir, Nasıl Kullanılır? Kendi Skill'inizi Oluşturma | Claude Dersleri 4",
+     "url": "https://www.youtube.com/watch?v=CF-bFnnzpnQ",
+     "zaman": "13 sa. önce",
+     "sure": "16:29",
+     "izlenme": "79 görüntüleme"
+    }
+   ],
    "hafta": [
     {
      "baslik": "Claude ile Belge, Sunum, Tablo ve Tanıtım Sayfası Hazırlama (Artifacts) | Claude Dersleri 3",
      "url": "https://www.youtube.com/watch?v=2-sOddUntLs",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "16:14",
-     "izlenme": "65 görüntüleme"
+     "izlenme": "73 görüntüleme"
     },
     {
      "baslik": "Helium 10 Follow-Up Nasıl Kullanılır? Amazon'da Otomatik Yorum İsteği (Request a Review)",
      "url": "https://www.youtube.com/watch?v=uqiwdWsbD9k",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "14:41",
-     "izlenme": "70 görüntüleme"
+     "izlenme": "77 görüntüleme"
     },
     {
      "baslik": "Claude'a PDF ve Excel Yükleme, Projects Kullanımı ve Research | Claude Dersleri 2",
      "url": "https://www.youtube.com/watch?v=d-uOMoLVgyE",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "16:27",
-     "izlenme": "331 görüntüleme"
+     "izlenme": "343 görüntüleme"
     },
     {
      "baslik": "Amazon Hesabını Durdurmak: Bireysel Plan, Tatil Modu ve Üyelik Ücreti İadesi",
      "url": "https://www.youtube.com/watch?v=6l4XhHqDMS8",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "2:57",
-     "izlenme": "28 görüntüleme"
+     "izlenme": "29 görüntüleme"
     },
     {
      "baslik": "Amazon \"Hesabınız Risk Altında\" Uyarısı: INFORM Act Onayı (Adım Adım)",
      "url": "https://www.youtube.com/watch?v=jvZ_hj3MFhY",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "2:47",
-     "izlenme": "25 görüntüleme"
-    },
-    {
-     "baslik": "Claude Nasıl Kullanılır? Sıfırdan Kurulum ve Verimli Kullanım | Claude Dersleri 1",
-     "url": "https://www.youtube.com/watch?v=LfvXQn29Eso",
-     "zaman": "6 gün önce",
-     "sure": "7:57",
-     "izlenme": "295 görüntüleme"
+     "izlenme": "27 görüntüleme"
     }
    ]
   },
@@ -594,9 +604,9 @@
     {
      "baslik": "Uygulaman Neden Satmıyor?",
      "url": "https://www.youtube.com/watch?v=MqryMOAzTAw",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "24:27",
-     "izlenme": "3,1 bin görüntüleme"
+     "izlenme": "3,4 bin görüntüleme"
     }
    ]
   },
@@ -618,98 +628,89 @@
     {
      "baslik": "I Found Mars on Earth! 🇧🇴 | Story 214 | Solo Motorcycle Adventure",
      "url": "https://www.youtube.com/watch?v=EaSPDB1CzVE",
-     "zaman": "1 gün önce",
+     "zaman": "2 gün önce",
      "sure": "34:49",
-     "izlenme": "103 bin görüntüleme"
+     "izlenme": "123 bin görüntüleme"
     },
     {
      "baslik": "Bolivia’s Culture Is Unlike Anywhere Else 🇧🇴 | Story 213 | Solo Motorcycle Adventure",
      "url": "https://www.youtube.com/watch?v=_BXOdHpv-_E",
-     "zaman": "5 gün önce",
+     "zaman": "6 gün önce",
      "sure": "34:28",
-     "izlenme": "134 bin görüntüleme"
+     "izlenme": "136 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "WildLens by Abrar",
    "grup": "seyahat",
-   "durum": "okundu",
+   "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@WildlensbyAbrar/videos",
-   "videolar": [
+   "videolar": [],
+   "hafta": [
     {
      "baslik": "I Was Denied Entry Into Nicaragua 🇳🇮 and Forced Back to Honduras 🇭🇳 S9 EP 111 | Pakistan to Americas",
      "url": "https://www.youtube.com/watch?v=SM2u0cHZX54",
-     "zaman": "14 sa. önce",
+     "zaman": "1 gün önce",
      "sure": "37:15",
-     "izlenme": "195 bin görüntüleme"
-    }
-   ],
-   "hafta": [
-    {
-     "baslik": "Honduras Police Warned Me NOT to Take This Road 🇭🇳 S9 EP 110 | Pakistan to Americas Motorcycle Tour",
-     "url": "https://www.youtube.com/watch?v=Ub5Uj6F1QfQ",
-     "zaman": "6 gün önce",
-     "sure": "30:55",
-     "izlenme": "306 bin görüntüleme"
+     "izlenme": "389 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "Vir Guidetti",
    "grup": "seyahat",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@virguidetti/videos",
-   "videolar": [],
-   "hafta": [
+   "videolar": [
     {
-     "baslik": "Un HOMBRE me propone CASAMIENTO - Bolivia en Moto Ep 12",
-     "url": "https://www.youtube.com/watch?v=6XMzA3__osg",
-     "zaman": "6 gün önce",
-     "sure": "28:20",
-     "izlenme": "344 bin görüntüleme"
+     "baslik": "Mi MENTE me juega una MALA PASADA en el MEDIO de la NADA - Bolivia en Moto Ep 13",
+     "url": "https://www.youtube.com/watch?v=iUC6UtYEJbc",
+     "zaman": "7 sa. önce",
+     "sure": "29:41",
+     "izlenme": "117 bin görüntüleme"
     }
-   ]
+   ],
+   "hafta": []
   },
   {
    "ad": "Una Moto",
    "grup": "seyahat",
-   "durum": "okundu",
+   "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@Una_Moto/videos",
-   "videolar": [
+   "videolar": [],
+   "hafta": [
     {
      "baslik": "In Angola, Selling Black Market Fuel Is Wholesome Family Fun 🇦🇴",
      "url": "https://www.youtube.com/watch?v=2BEEqdx7-2g",
-     "zaman": "15 sa. önce",
+     "zaman": "1 gün önce",
      "sure": "34:50",
-     "izlenme": "64 bin görüntüleme"
-    }
-   ],
-   "hafta": [
+     "izlenme": "93 bin görüntüleme"
+    },
     {
-     "baslik": "The Bridges Were Destroyed… Then Replaced With This 🇦🇴",
+     "baslik": "He Wants Me to Leave… But My Bike Is Broken 🇦🇴",
      "url": "https://www.youtube.com/watch?v=Qn7Bf8n0DXw",
-     "zaman": "4 gün önce",
+     "zaman": "5 gün önce",
      "sure": "32:16",
-     "izlenme": "125 bin görüntüleme"
+     "izlenme": "129 bin görüntüleme"
     }
    ]
   },
   {
    "ad": "Uğur Taşcı",
    "grup": "seyahat",
-   "durum": "okundu",
+   "durum": "Yeni video yok",
    "kanalUrl": "https://www.youtube.com/@UGURTASCIOFFICIAL/videos",
-   "videolar": [
+   "videolar": [],
+   "hafta": [
     {
      "baslik": "Tır Yolculuğuna Kısa bir Tatil",
      "url": "https://www.youtube.com/watch?v=1FCMayOGy4Q",
-     "zaman": "12 sa. önce",
+     "zaman": "1 gün önce",
      "sure": "20:01",
-     "izlenme": "32 bin görüntüleme"
+     "izlenme": "49 bin görüntüleme"
     }
-   ],
-   "hafta": []
+   ]
   },
   {
    "ad": "Off She Goes",
@@ -737,84 +738,36 @@
     {
      "baslik": "Petra’nın Kayıp Arap Krallığı (Hazine’nin İçinde Ne Saklı?)",
      "url": "https://www.youtube.com/watch?v=HuUfEF4JIpM",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "33:00",
-     "izlenme": "5 milyon görüntüleme"
+     "izlenme": "5,5 milyon görüntüleme"
     }
    ]
   },
   {
    "ad": "Itchy Boots",
    "grup": "seyahat",
-   "durum": "Yeni video yok",
+   "durum": "okundu",
    "kanalUrl": "https://www.youtube.com/@ItchyBoots/videos",
-   "videolar": [],
+   "videolar": [
+    {
+     "baslik": "The Samurai still exist... and I found them 🇯🇵 |S8, EP179",
+     "url": "https://www.youtube.com/watch?v=xQaYu9lBStU",
+     "zaman": "14 sa. önce",
+     "sure": "22:55",
+     "izlenme": "635 bin görüntüleme"
+    }
+   ],
    "hafta": [
     {
      "baslik": "How to stop the urge to try Japanese things 🇯🇵 |S8, EP178",
      "url": "https://www.youtube.com/watch?v=pJgHQYQUN94",
-     "zaman": "3 gün önce",
+     "zaman": "4 gün önce",
      "sure": "17:52",
-     "izlenme": "933 bin görüntüleme"
-    },
-    {
-     "baslik": "Japan is more dangerous than I thought 🇯🇵 |S8, EP177",
-     "url": "https://www.youtube.com/watch?v=Jj3J9oM9ko4",
-     "zaman": "6 gün önce",
-     "sure": "22:32",
-     "izlenme": "1,1 milyon görüntüleme"
+     "izlenme": "977 bin görüntüleme"
     }
    ]
   }
  ],
- "gunIci": [
-  {
-   "kanal": "Cevheri Güven",
-   "baslik": "SEÇİM: MASADA ÜÇ TARİH ÜÇ PLAN",
-   "url": "https://www.youtube.com/watch?v=GQpzM_twpgI",
-   "zaman": "9 dk. önce yayınlandı",
-   "sure": "52:56",
-   "izlenme": "31 bin görüntüleme"
-  },
-  {
-   "kanal": "Görkem Sakınmaz",
-   "baslik": "GELECEĞİN MESLEKLERİ 2032",
-   "url": "https://www.youtube.com/watch?v=cbHq5HUMNf4",
-   "zaman": "3 sa. önce",
-   "sure": "9:26",
-   "izlenme": "293 görüntüleme"
-  },
-  {
-   "kanal": "Said Sefa",
-   "baslik": "Dış Güçler Yayını Bastı",
-   "url": "https://www.youtube.com/watch?v=8W61QxjUyjQ",
-   "zaman": "50 dk. önce",
-   "sure": "1:09",
-   "izlenme": "2 bin görüntüleme"
-  },
-  {
-   "kanal": "Ömer Göçmen",
-   "baslik": "Antigravity Token Limiti Neden Hızlı Bitiyor? Swarm, Orchestrator, Model Seçimi",
-   "url": "https://www.youtube.com/watch?v=iptDgeH_P00",
-   "zaman": "1 sa. önce",
-   "sure": "9:42",
-   "izlenme": "294 görüntüleme"
-  },
-  {
-   "kanal": "Mevlüt Gür",
-   "baslik": "Claude Skills Nedir, Nasıl Kullanılır? Kendi Skill'inizi Oluşturma | Claude Dersleri 4",
-   "url": "https://www.youtube.com/watch?v=CF-bFnnzpnQ",
-   "zaman": "10 dk. önce",
-   "sure": "16:29",
-   "izlenme": ""
-  },
-  {
-   "kanal": "Itchy Boots",
-   "baslik": "The Samurai still exist... and I found them 🇯🇵 |S8, EP179",
-   "url": "https://www.youtube.com/watch?v=xQaYu9lBStU",
-   "zaman": "1 sa. önce",
-   "sure": "22:55",
-   "izlenme": "32 bin görüntüleme"
-  }
- ]
+ "gunIci": []
 }
