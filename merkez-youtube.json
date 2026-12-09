@@ -807,5 +807,22 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "TR724",
+   "baslik": "BÖYLE MUHALEFETE AZ BİLE. \"BİZ RAZIYIZ\" DEDİLER. [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=uCa1n52ct1U",
+   "zaman": "3 sa. önce",
+   "sure": "10:27",
+   "izlenme": "9,1 bin görüntüleme"
+  },
+  {
+   "kanal": "İsa Nurdoğdu",
+   "baslik": "Gemini 4 Neon Varken Neden Hâlâ Claude Kullanıyoruz?",
+   "url": "https://www.youtube.com/watch?v=F_gcpZPe6I0",
+   "zaman": "41 dk. önce",
+   "sure": "12:55",
+   "izlenme": "282 görüntüleme"
+  }
+ ]
 }
