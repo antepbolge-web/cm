@@ -33,6 +33,6 @@
   "telefon": {"code": 58,"surum": "1.57","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Tasarım seçiliyken Tema satırı soluk görünür"},
   "arama": {"code": 35,"surum": "1.2.27","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Apple görünümü, Tahoe tarzı (Ayarlar › Tasarım)"},
   "hesap": {"code": 12,"surum": "1.6.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Tuş köşeleri seçilen tasarıma uyar (macOS, Material, Windows)"},
-  "keyboard": {"code": 8, "surum": "1.0.7", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.keyboard", "ad": "Keyboard", "yenilik": "Tasarım listesinde renk örneği; 25*4= yazınca sonuç öneri şeridinde"}
+  "keyboard": {"code": 9, "surum": "1.0.8", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.keyboard", "ad": "Keyboard", "yenilik": "Kısayolda %tarih% ve %saat%; hesap sonucunda binlik ayraç (1.250,5)"}
 }
 
