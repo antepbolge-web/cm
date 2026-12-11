@@ -32,7 +32,7 @@
   "seker": {"code": 19,"surum": "1.8.0","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.seker","ad":"Şeker Defteri","yenilik": "iOS, macOS, Material ve Windows 11 tasarımları (Ayarlar › Görünüm › Tasarım)"},
   "telefon": {"code": 58,"surum": "1.57","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Tasarım seçiliyken Tema satırı soluk görünür"},
   "arama": {"code": 35,"surum": "1.2.27","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Apple görünümü, Tahoe tarzı (Ayarlar › Tasarım)"},
-  "hesap": {"code": 10,"surum": "1.5.2","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Yeni tuş düzeni ve görünüm"},
+  "hesap": {"code": 11,"surum": "1.6.0","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "iOS, macOS, Material ve Windows 11 tasarımları (Ayarlar › Görünüm › Tasarım)"},
   "keyboard": {"code": 5, "surum": "1.0.4", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.keyboard", "ad": "Keyboard", "yenilik": "Kısayol yedeği: tek dosyaya yedekle, yedekten yükle"}
 }
 
