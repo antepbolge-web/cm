@@ -32,7 +32,7 @@
   "seker": {"code": 19,"surum": "1.8.0","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.seker","ad":"Şeker Defteri","yenilik": "iOS, macOS, Material ve Windows 11 tasarımları (Ayarlar › Görünüm › Tasarım)"},
   "telefon": {"code": 58,"surum": "1.57","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.cafer.teltest","ad":"Telefon","yenilik": "Tasarım seçiliyken Tema satırı soluk görünür"},
   "arama": {"code": 35,"surum": "1.2.27","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Apple görünümü, Tahoe tarzı (Ayarlar › Tasarım)"},
-  "hesap": {"code": 12,"surum": "1.6.1","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Tuş köşeleri seçilen tasarıma uyar (macOS, Material, Windows)"},
+  "hesap": {"code": 13,"surum": "1.6.2","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Bildirim paneline Hesap kutucuğu: tek dokunuşla açılır"},
   "keyboard": {"code": 10, "surum": "1.0.9", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.keyboard", "ad": "Keyboard", "yenilik": "Pano süzgeci: Tümü, Sabit, IBAN, Telefon, Bağlantı"}
 }
 
