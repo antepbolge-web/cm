@@ -34,6 +34,6 @@
   "arama": {"code": 35,"surum": "1.2.27","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"tr.cafer.aramaasistani.duzenleme.deneme","ad":"Spotlight","yenilik": "Apple görünümü, Tahoe tarzı (Ayarlar › Tasarım)"},
   "hesap": {"code": 22,"surum": "1.6.11","link":"https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu","paket":"com.korhesap.makine.onizleme","ad":"Hesap Makinesi Deneme","yenilik": "Geçmiş\u0027te kayıt silme (✕) ve Temizle düğmesi"},
   "keyboard": {"code": 10, "surum": "1.0.9", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.keyboard", "ad": "Keyboard", "yenilik": "Pano süzgeci: Tümü, Sabit, IBAN, Telefon, Bağlantı"},
-  "pc_araclar": {"code": 10100, "surum": "1.1.0", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.araclar", "ad": "Araçlar", "yenilik": "Dosyayı kim kilitliyor (sağ tıktan da), Fareyi bul (Win+Ctrl+B), yeni sürüm haberi"}
+  "pc_araclar": {"code": 10200, "surum": "1.2.0", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.araclar", "ad": "Araçlar", "yenilik": "Mac görünümü ve kendi Dock\u0027u: tek tıkla Mac tarzı masaüstü, Windows\u0027a dön ile geri alınır"}
 }
 
