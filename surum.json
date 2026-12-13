@@ -36,6 +36,6 @@
   "keyboard": {"code": 10, "surum": "1.0.9", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.keyboard", "ad": "Keyboard", "yenilik": "Pano süzgeci: Tümü, Sabit, IBAN, Telefon, Bağlantı"},
   "pc_araclar": {"code": 10309, "surum": "1.3.9", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.araclar", "ad": "Araçlar", "yenilik": "Dock\u0027taki Spotlight simgesi Alt+Boşluk kadar hızlı açılır"},
   "takvim": {"code": 8, "surum": "1.0.7", "paket": "tr.cafer.takvim", "ad": "Takvim", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "yenilik": "Yıl görünümünde gün rakamları sığacak kadar küçülür, birbirine yapışmaz"},
-  "yapitlar": {"code": 1, "surum": "1.0.0", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.yapitlar", "ad": "Yapıtlar", "yenilik": "İlk sürüm: claude.ai yapıtları telefonda, internetsiz (ilk yapıt: Mektûbât Cuma Mesajı)."}
+  "yapitlar": {"code": 2, "surum": "1.0.1", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.yapitlar", "ad": "Yapıtlar", "yenilik": "Yazılar biraz küçüldü (telefonun yazı ölçeğinin %85\u0027i)."}
 }
 
