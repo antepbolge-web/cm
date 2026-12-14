@@ -856,5 +856,30 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "Adem Yavuz Arslan",
+   "baslik": "HİDAYET KARACA 12 YILDIR HAPİSTE, ADALET İÇİN NE KADAR BEKLEYECEKSİNİZ ?",
+   "url": "https://www.youtube.com/watch?v=yGieho72lRA",
+   "zaman": "4 sa. önce",
+   "sure": "12:06",
+   "izlenme": "5,1 bin görüntüleme"
+  },
+  {
+   "kanal": "TR724",
+   "baslik": "FON VURGUNU KAPANDI ARTIK DALGA GEÇİYORLAR! [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=8PriwzfnjK8",
+   "zaman": "3 sa. önce",
+   "sure": "13:31",
+   "izlenme": "7,7 bin görüntüleme"
+  },
+  {
+   "kanal": "İsa Nurdoğdu",
+   "baslik": "SpaceX Mühendisleri Açıkladı: Yapay Zekayı Kullanmanın Yeni Kuralları",
+   "url": "https://www.youtube.com/watch?v=RN2HexCx3dk",
+   "zaman": "2 sa. önce",
+   "sure": "12:32",
+   "izlenme": "1 bin görüntüleme"
+  }
+ ]
 }
