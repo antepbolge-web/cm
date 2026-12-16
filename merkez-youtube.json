@@ -827,5 +827,30 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "TR724",
+   "baslik": "MECLİSTE FON İTİRAFI. ÇALAN ÇALDI, OLAY KAPANDI! [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=TwZsz-rNbY4",
+   "zaman": "3 sa. önce",
+   "sure": "12:41",
+   "izlenme": "10 bin görüntüleme"
+  },
+  {
+   "kanal": "İsa Nurdoğdu",
+   "baslik": "GPT-6.3 Astra'yı Herkes Övüyor Ama...",
+   "url": "https://www.youtube.com/watch?v=Bib9Edn1JQw",
+   "zaman": "1 sa. önce",
+   "sure": "11:39",
+   "izlenme": "322 görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "OpenAI Skydive Bilgisayarımı Devraldı… Montaj Bile Yaptı!",
+   "url": "https://www.youtube.com/watch?v=YdElYkDa9ug",
+   "zaman": "15 dk. önce",
+   "sure": "9:19",
+   "izlenme": "26 görüntüleme"
+  }
+ ]
 }
