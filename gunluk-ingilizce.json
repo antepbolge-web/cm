@@ -1,0 +1,34 @@
+{
+ "tarih": "2026-12-17",
+ "konu": "Shopping",
+ "seviye": "A2",
+ "surum": "1797487568-8813",
+ "cumleler": [
+  {
+   "tr": "Dün yeni bir ceket aldım.",
+   "en": "I bought a new jacket yesterday.",
+   "alt": [
+    "Yesterday I bought a new jacket."
+   ]
+  },
+  {
+   "tr": "Bu gömlek ne kadar?",
+   "en": "How much does this shirt cost?",
+   "alt": [
+    "How much is this shirt?"
+   ]
+  },
+  {
+   "tr": "Yarın alışveriş merkezine gideceğim.",
+   "en": "I will go to the mall tomorrow.",
+   "alt": [
+    "I'll go to the mall tomorrow.",
+    "I will go to the shopping mall tomorrow.",
+    "I'll go to the shopping mall tomorrow.",
+    "I will go to the shopping centre tomorrow.",
+    "I will go to the shopping center tomorrow.",
+    "Tomorrow I will go to the mall."
+   ]
+  }
+ ]
+}
