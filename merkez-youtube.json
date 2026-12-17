@@ -823,5 +823,30 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "Adem Yavuz Arslan",
+   "baslik": "1725 aralık",
+   "url": "https://www.youtube.com/watch?v=Az6YSp2LNoY",
+   "zaman": "4 sa. önce",
+   "sure": "53:25",
+   "izlenme": "8,8 bin görüntüleme"
+  },
+  {
+   "kanal": "TR724",
+   "baslik": "TRUMP'I YALANLADI. MIAMI'DE BAŞKA UÇAKTA BAŞKA [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=6URqo9MhdQM",
+   "zaman": "3 sa. önce",
+   "sure": "9:37",
+   "izlenme": "8 bin görüntüleme"
+  },
+  {
+   "kanal": "Mevlüt Gür",
+   "baslik": "Claude Code Nedir? Kod Bilmeden Tanıtım Sayfası ve Kendi Aracınızı Kurmak | Claude Dersleri 7",
+   "url": "https://www.youtube.com/watch?v=gmpVKsdxw8Y",
+   "zaman": "3 sa. önce",
+   "sure": "14:23",
+   "izlenme": "2 görüntüleme"
+  }
+ ]
 }
