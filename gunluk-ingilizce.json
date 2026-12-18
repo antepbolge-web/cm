@@ -1,33 +1,39 @@
 {
- "tarih": "2026-12-17",
- "konu": "Shopping",
- "seviye": "A2",
- "surum": "1797487568-8813",
+ "tarih": "2026-12-18",
+ "konu": "Daily routine",
+ "seviye": "A1",
+ "surum": "1797573970-2186",
  "cumleler": [
   {
-   "tr": "Dün yeni bir ceket aldım.",
-   "en": "I bought a new jacket yesterday.",
+   "tr": "Her sabah saat yedide uyanırım.",
+   "en": "I wake up at seven every morning.",
    "alt": [
-    "Yesterday I bought a new jacket."
+    "I wake up at 7 every morning",
+    "Every morning I wake up at seven",
+    "Every morning I wake up at 7",
+    "I get up at seven every morning",
+    "I get up at 7 every morning"
    ]
   },
   {
-   "tr": "Bu gömlek ne kadar?",
-   "en": "How much does this shirt cost?",
+   "tr": "Dün ailemle kahvaltı yaptım.",
+   "en": "I had breakfast with my family yesterday.",
    "alt": [
-    "How much is this shirt?"
+    "Yesterday I had breakfast with my family",
+    "I ate breakfast with my family yesterday",
+    "Yesterday I ate breakfast with my family"
    ]
   },
   {
-   "tr": "Yarın alışveriş merkezine gideceğim.",
-   "en": "I will go to the mall tomorrow.",
+   "tr": "Bu gece erken yatacağım.",
+   "en": "I will go to bed early tonight.",
    "alt": [
-    "I'll go to the mall tomorrow.",
-    "I will go to the shopping mall tomorrow.",
-    "I'll go to the shopping mall tomorrow.",
-    "I will go to the shopping centre tomorrow.",
-    "I will go to the shopping center tomorrow.",
-    "Tomorrow I will go to the mall."
+    "I'll go to bed early tonight",
+    "Tonight I will go to bed early",
+    "Tonight I'll go to bed early",
+    "I am going to go to bed early tonight",
+    "I'm going to go to bed early tonight",
+    "I will sleep early tonight"
    ]
   }
  ]
