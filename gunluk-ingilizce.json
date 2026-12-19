@@ -1,39 +1,36 @@
 {
- "tarih": "2026-12-18",
- "konu": "Daily routine",
- "seviye": "A1",
- "surum": "1797573970-2186",
+ "tarih": "2026-12-19",
+ "konu": "Phone call",
+ "seviye": "A2",
+ "surum": "1797660377-32f9",
  "cumleler": [
   {
-   "tr": "Her sabah saat yedide uyanırım.",
-   "en": "I wake up at seven every morning.",
+   "tr": "Dün akşam kardeşimi aradım.",
+   "en": "I called my brother yesterday evening.",
    "alt": [
-    "I wake up at 7 every morning",
-    "Every morning I wake up at seven",
-    "Every morning I wake up at 7",
-    "I get up at seven every morning",
-    "I get up at 7 every morning"
+    "yesterday evening i called my brother",
+    "i called my brother last night",
+    "last night i called my brother"
    ]
   },
   {
-   "tr": "Dün ailemle kahvaltı yaptım.",
-   "en": "I had breakfast with my family yesterday.",
+   "tr": "Seni yarın sabah geri arayacağım.",
+   "en": "I will call you back tomorrow morning.",
    "alt": [
-    "Yesterday I had breakfast with my family",
-    "I ate breakfast with my family yesterday",
-    "Yesterday I ate breakfast with my family"
+    "i'll call you back tomorrow morning",
+    "tomorrow morning i will call you back",
+    "tomorrow morning i'll call you back"
    ]
   },
   {
-   "tr": "Bu gece erken yatacağım.",
-   "en": "I will go to bed early tonight.",
+   "tr": "O, geceleri telefonuna cevap vermez.",
+   "en": "She doesn't answer her phone at night.",
    "alt": [
-    "I'll go to bed early tonight",
-    "Tonight I will go to bed early",
-    "Tonight I'll go to bed early",
-    "I am going to go to bed early tonight",
-    "I'm going to go to bed early tonight",
-    "I will sleep early tonight"
+    "she does not answer her phone at night",
+    "he doesn't answer his phone at night",
+    "he does not answer his phone at night",
+    "she doesn't answer her phone at nights",
+    "she does not answer her phone at nights"
    ]
   }
  ]
