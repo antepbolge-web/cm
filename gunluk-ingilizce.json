@@ -1,36 +1,34 @@
 {
- "tarih": "2026-12-19",
- "konu": "Phone call",
+ "tarih": "2026-12-20",
+ "konu": "At the market",
  "seviye": "A2",
- "surum": "1797660377-32f9",
+ "surum": "1797746763-6f43",
  "cumleler": [
   {
-   "tr": "Dün akşam kardeşimi aradım.",
-   "en": "I called my brother yesterday evening.",
+   "tr": "Dün pazardan taze domates aldım.",
+   "en": "I bought fresh tomatoes at the market yesterday.",
    "alt": [
-    "yesterday evening i called my brother",
-    "i called my brother last night",
-    "last night i called my brother"
+    "Yesterday I bought fresh tomatoes at the market.",
+    "I bought fresh tomatoes from the market yesterday.",
+    "Yesterday I bought fresh tomatoes from the market."
    ]
   },
   {
-   "tr": "Seni yarın sabah geri arayacağım.",
-   "en": "I will call you back tomorrow morning.",
+   "tr": "Elmalar bu hafta çok ucuz.",
+   "en": "The apples are very cheap this week.",
    "alt": [
-    "i'll call you back tomorrow morning",
-    "tomorrow morning i will call you back",
-    "tomorrow morning i'll call you back"
+    "Apples are very cheap this week.",
+    "This week the apples are very cheap.",
+    "This week apples are very cheap."
    ]
   },
   {
-   "tr": "O, geceleri telefonuna cevap vermez.",
-   "en": "She doesn't answer her phone at night.",
+   "tr": "Yarın biraz peynir ve ekmek alacağım.",
+   "en": "I will buy some cheese and bread tomorrow.",
    "alt": [
-    "she does not answer her phone at night",
-    "he doesn't answer his phone at night",
-    "he does not answer his phone at night",
-    "she doesn't answer her phone at nights",
-    "she does not answer her phone at nights"
+    "Tomorrow I will buy some cheese and bread.",
+    "I'll buy some cheese and bread tomorrow.",
+    "Tomorrow I'll buy some cheese and bread."
    ]
   }
  ]
