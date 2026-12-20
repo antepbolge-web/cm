@@ -803,5 +803,30 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "Deli Haber TV",
+   "baslik": "AKP’DE İÇ SAVAŞ ÇIKTI! HAKİM VE SAVCILAR YARGILANACAK! DEVLET DEĞİL MAFYA!",
+   "url": "https://www.youtube.com/watch?v=ClyxbpWYm74",
+   "zaman": "3 sa. önce",
+   "sure": "14:38",
+   "izlenme": "402 görüntüleme"
+  },
+  {
+   "kanal": "Ömer Göçmen",
+   "baslik": "3D’de Neden Claude Sonnet 5.5 Yerine Gemini 4 Helium’u Seçtim?",
+   "url": "https://www.youtube.com/watch?v=N88gMVTB3kg",
+   "zaman": "3 dk. önce",
+   "sure": "10:17",
+   "izlenme": "8 görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "Muse Video 2 ile Kendi Yarışma Programımı Yaptım",
+   "url": "https://www.youtube.com/watch?v=yy6AxJ2vJY8",
+   "zaman": "1 sa. önce",
+   "sure": "12:05",
+   "izlenme": "63 görüntüleme"
+  }
+ ]
 }
