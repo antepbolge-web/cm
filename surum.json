@@ -31,5 +31,5 @@
   "takvim": {"code": 19, "surum": "1.3.1", "paket": "tr.cafer.takvim", "ad": "Vakit ve Takvim", "link":"", "yenilik": "Saatler\u0027de arama, kategori ve Liste/2/3 sütun", "apk": "https://github.com/antepbolge-web/cafer-apk/releases/download/takvim-19/takvim-1.3.1.apk", "sha256": "bae1711c81a3d1a2c879a6a89949ca019160d2a6d4eb72ac856e99fee645fe96"},
   "pc_ekran": {"code": 10001, "surum": "1.0.1", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.ekrantercumani", "ad": "Ekran Tercümanı", "yenilik": "Tek tuş: F10 alan seç → Türkçe balon, F11 altyazı izle"},
   "pc_dock": {"code": 10702, "surum": "1.7.2", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.dock", "ad": "Dock", "yenilik": "ONLYOFFICE: simgede nokta ve önizleme; simgeye tıklayınca kernel.dll uyarısı yerine program açılır"},
-  "aura": {"code": 8, "surum": "2.1.0", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.aura", "ad": "Aura", "yenilik": "iOS görünümü: iOS simgeler, cam dock"}
+  "aura": {"code": 9, "surum": "2.2.0", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.aura", "ad": "Aura", "yenilik": "iOS görünümü düzeldi + dock üstünde Ara hapı"}
 }
