@@ -31,5 +31,5 @@
   "takvim": {"code": 20, "surum": "1.3.2", "paket": "tr.cafer.takvim", "ad": "Vakit ve Takvim", "link":"", "yenilik": "Yeni uygulama simgesi (iOS tarzı)", "apk": "https://github.com/antepbolge-web/cafer-apk/releases/download/takvim-20/takvim-1.3.2.apk", "sha256": "e2b911d904b3add2b59a9e831d2cd708c9c598aeaf29145d50d15b6a316823b0"},
   "pc_ekran": {"code": 10001, "surum": "1.0.1", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.ekrantercumani", "ad": "Ekran Tercümanı", "yenilik": "Tek tuş: F10 alan seç → Türkçe balon, F11 altyazı izle"},
   "pc_dock": {"code": 10702, "surum": "1.7.2", "link": "https://drive.google.com/drive/folders/1RZaAfYegu8UU-ngONc4yUy-fDxb6ujEo", "paket": "tr.cafer.dock", "ad": "Dock", "yenilik": "ONLYOFFICE: simgede nokta ve önizleme; simgeye tıklayınca kernel.dll uyarısı yerine program açılır"},
-  "aura": {"code": 16, "surum": "2.8.0", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.aura", "ad": "Aura", "yenilik": "Kitaplık arka planı: Açık / Koyu / Cam / Renk, saydamlık, renk seçimi"}
+  "aura": {"code": 17, "surum": "2.8.1", "link": "https://drive.google.com/drive/folders/18pdAZmpNp-LtRXBIsK3qW7BPAHIJ3gmu", "paket": "tr.cafer.aura", "ad": "Aura", "yenilik": "Kitaplıkta en fazla 6 grup, kısa arama yazısı"}
 }
