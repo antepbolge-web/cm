@@ -804,5 +804,38 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "TR724",
+   "baslik": "ARTIK İTİRAF EDİYORLAR. BU ŞARTLARDA SEÇİME GİDEMEYİZ [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=XtQ_cJdPBFw",
+   "zaman": "3 sa. önce",
+   "sure": "7:35",
+   "izlenme": "6,5 bin görüntüleme"
+  },
+  {
+   "kanal": "Ömer Göçmen",
+   "baslik": "GPT 6.3 Astra ve C++ ile Sahneyi Kodlayınca Ne Değişiyor? | Seedance 2.6",
+   "url": "https://www.youtube.com/watch?v=8BVMyHiE5hc",
+   "zaman": "3 dk. önce",
+   "sure": "12:00",
+   "izlenme": "4 görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "Kodla Çizdiğim Parkuru Seedance 2.6 ile Filme Çevirdim",
+   "url": "https://www.youtube.com/watch?v=rCcU1r_KpIU",
+   "zaman": "2 sa. önce",
+   "sure": "13:10",
+   "izlenme": "113 görüntüleme"
+  },
+  {
+   "kanal": "Nouria Newman",
+   "baslik": "KLANIKLINI X-MAS MIRACLE",
+   "url": "https://www.youtube.com/watch?v=ne_hpJemfo4",
+   "zaman": "8 dk. önce",
+   "sure": "26:31",
+   "izlenme": "3 görüntüleme"
+  }
+ ]
 }
