@@ -1,34 +1,34 @@
 {
- "tarih": "2026-12-20",
- "konu": "At the market",
- "seviye": "A2",
- "surum": "1797746763-6f43",
+ "tarih": "2026-12-21",
+ "konu": "At the restaurant",
+ "seviye": "A1",
+ "surum": "1797833172-765b",
  "cumleler": [
   {
-   "tr": "Dün pazardan taze domates aldım.",
-   "en": "I bought fresh tomatoes at the market yesterday.",
+   "tr": "Bir fincan çay istiyorum, lütfen.",
+   "en": "I want a cup of tea, please.",
    "alt": [
-    "Yesterday I bought fresh tomatoes at the market.",
-    "I bought fresh tomatoes from the market yesterday.",
-    "Yesterday I bought fresh tomatoes from the market."
+    "i would like a cup of tea please",
+    "id like a cup of tea please",
+    "i want a cup of tea"
    ]
   },
   {
-   "tr": "Elmalar bu hafta çok ucuz.",
-   "en": "The apples are very cheap this week.",
+   "tr": "Dün restoranda balık yedik.",
+   "en": "We ate fish at the restaurant yesterday.",
    "alt": [
-    "Apples are very cheap this week.",
-    "This week the apples are very cheap.",
-    "This week apples are very cheap."
+    "yesterday we ate fish at the restaurant",
+    "we ate fish in the restaurant yesterday",
+    "yesterday we ate fish in the restaurant"
    ]
   },
   {
-   "tr": "Yarın biraz peynir ve ekmek alacağım.",
-   "en": "I will buy some cheese and bread tomorrow.",
+   "tr": "Hesabı şimdi ödeyeceğim.",
+   "en": "I will pay the bill now.",
    "alt": [
-    "Tomorrow I will buy some cheese and bread.",
-    "I'll buy some cheese and bread tomorrow.",
-    "Tomorrow I'll buy some cheese and bread."
+    "ill pay the bill now",
+    "i will pay the check now",
+    "now i will pay the bill"
    ]
   }
  ]
