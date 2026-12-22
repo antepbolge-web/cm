@@ -1,34 +1,33 @@
 {
- "tarih": "2026-12-21",
- "konu": "At the restaurant",
- "seviye": "A1",
- "surum": "1797833172-765b",
+ "tarih": "2026-12-22",
+ "konu": "the weather",
+ "seviye": "A2",
+ "surum": "1797919570-0c87",
  "cumleler": [
   {
-   "tr": "Bir fincan çay istiyorum, lütfen.",
-   "en": "I want a cup of tea, please.",
+   "tr": "Dün İstanbul'da çok yağmur yağdı.",
+   "en": "It rained a lot in Istanbul yesterday.",
    "alt": [
-    "i would like a cup of tea please",
-    "id like a cup of tea please",
-    "i want a cup of tea"
+    "Yesterday it rained a lot in Istanbul.",
+    "It rained very much in Istanbul yesterday."
    ]
   },
   {
-   "tr": "Dün restoranda balık yedik.",
-   "en": "We ate fish at the restaurant yesterday.",
+   "tr": "Yarın hava soğuk ve rüzgârlı olacak.",
+   "en": "It will be cold and windy tomorrow.",
    "alt": [
-    "yesterday we ate fish at the restaurant",
-    "we ate fish in the restaurant yesterday",
-    "yesterday we ate fish in the restaurant"
+    "Tomorrow it will be cold and windy.",
+    "The weather will be cold and windy tomorrow.",
+    "Tomorrow the weather will be cold and windy."
    ]
   },
   {
-   "tr": "Hesabı şimdi ödeyeceğim.",
-   "en": "I will pay the bill now.",
+   "tr": "Kışın her zaman şemsiyemi yanıma alırım.",
+   "en": "I always take my umbrella in winter.",
    "alt": [
-    "ill pay the bill now",
-    "i will pay the check now",
-    "now i will pay the bill"
+    "In winter I always take my umbrella.",
+    "I always take my umbrella with me in winter.",
+    "In winter I always take my umbrella with me."
    ]
   }
  ]
