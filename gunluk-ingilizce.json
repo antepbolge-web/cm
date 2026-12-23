@@ -1,33 +1,36 @@
 {
- "tarih": "2026-12-22",
- "konu": "the weather",
- "seviye": "A2",
- "surum": "1797919570-0c87",
+ "tarih": "2026-12-23",
+ "konu": "Family",
+ "seviye": "A1",
+ "surum": "1798005979-333b",
  "cumleler": [
   {
-   "tr": "Dün İstanbul'da çok yağmur yağdı.",
-   "en": "It rained a lot in Istanbul yesterday.",
+   "tr": "Bir erkek kardeşim ve iki kız kardeşim var.",
+   "en": "I have one brother and two sisters.",
    "alt": [
-    "Yesterday it rained a lot in Istanbul.",
-    "It rained very much in Istanbul yesterday."
+    "i have a brother and two sisters",
+    "i've got one brother and two sisters",
+    "i have got one brother and two sisters"
    ]
   },
   {
-   "tr": "Yarın hava soğuk ve rüzgârlı olacak.",
-   "en": "It will be cold and windy tomorrow.",
+   "tr": "Annem dün akşam yemek pişirdi.",
+   "en": "My mother cooked dinner last night.",
    "alt": [
-    "Tomorrow it will be cold and windy.",
-    "The weather will be cold and windy tomorrow.",
-    "Tomorrow the weather will be cold and windy."
+    "my mom cooked dinner last night",
+    "my mum cooked dinner last night",
+    "my mother cooked dinner yesterday evening",
+    "my mother made dinner last night"
    ]
   },
   {
-   "tr": "Kışın her zaman şemsiyemi yanıma alırım.",
-   "en": "I always take my umbrella in winter.",
+   "tr": "Yarın büyükannemle büyükbabamı ziyaret edeceğiz.",
+   "en": "We will visit my grandparents tomorrow.",
    "alt": [
-    "In winter I always take my umbrella.",
-    "I always take my umbrella with me in winter.",
-    "In winter I always take my umbrella with me."
+    "we'll visit my grandparents tomorrow",
+    "tomorrow we will visit my grandparents",
+    "we will visit our grandparents tomorrow",
+    "we are going to visit my grandparents tomorrow"
    ]
   }
  ]
