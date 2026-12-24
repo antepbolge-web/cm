@@ -1,36 +1,38 @@
 {
- "tarih": "2026-12-23",
- "konu": "Family",
- "seviye": "A1",
- "surum": "1798005979-333b",
+ "tarih": "2026-12-24",
+ "konu": "Doctor",
+ "seviye": "A2",
+ "surum": "1798092375-c9bb",
  "cumleler": [
   {
-   "tr": "Bir erkek kardeşim ve iki kız kardeşim var.",
-   "en": "I have one brother and two sisters.",
+   "tr": "Ateşim olduğu için doktoru aradım.",
+   "en": "I called the doctor because I had a fever.",
    "alt": [
-    "i have a brother and two sisters",
-    "i've got one brother and two sisters",
-    "i have got one brother and two sisters"
+    "i phoned the doctor because i had a fever",
+    "i called the doctor because i had fever",
+    "i called my doctor because i had a fever",
+    "because i had a fever i called the doctor"
    ]
   },
   {
-   "tr": "Annem dün akşam yemek pişirdi.",
-   "en": "My mother cooked dinner last night.",
+   "tr": "Doktor her hastayı dikkatle dinler.",
+   "en": "The doctor listens to every patient carefully.",
    "alt": [
-    "my mom cooked dinner last night",
-    "my mum cooked dinner last night",
-    "my mother cooked dinner yesterday evening",
-    "my mother made dinner last night"
+    "the doctor listens carefully to every patient",
+    "the doctor carefully listens to every patient",
+    "the doctor listens to each patient carefully",
+    "the doctor listens carefully to each patient"
    ]
   },
   {
-   "tr": "Yarın büyükannemle büyükbabamı ziyaret edeceğiz.",
-   "en": "We will visit my grandparents tomorrow.",
+   "tr": "Bu ilacı kahvaltıdan sonra alacağım.",
+   "en": "I will take this medicine after breakfast.",
    "alt": [
-    "we'll visit my grandparents tomorrow",
-    "tomorrow we will visit my grandparents",
-    "we will visit our grandparents tomorrow",
-    "we are going to visit my grandparents tomorrow"
+    "i'll take this medicine after breakfast",
+    "i am going to take this medicine after breakfast",
+    "i'm going to take this medicine after breakfast",
+    "after breakfast i will take this medicine",
+    "after breakfast i'll take this medicine"
    ]
   }
  ]
