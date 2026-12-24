@@ -828,5 +828,22 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "TR724",
+   "baslik": "KORKUSUNDAN CEVAP VEREMEDİ [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=ZEWbKeuiBb4",
+   "zaman": "3 sa. önce",
+   "sure": "10:00",
+   "izlenme": "6,3 bin görüntüleme"
+  },
+  {
+   "kanal": "Digital Academy",
+   "baslik": "Claude Opus 5.6 Aslında Böyle Kullanılıyormuş! Anthropic Rehber Yayınladı",
+   "url": "https://www.youtube.com/watch?v=GtFSTIWYxQE",
+   "zaman": "1 sa. önce",
+   "sure": "15:03",
+   "izlenme": "417 görüntüleme"
+  }
+ ]
 }
