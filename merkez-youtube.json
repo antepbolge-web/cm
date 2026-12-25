@@ -811,5 +811,30 @@
    ]
   }
  ],
- "gunIci": []
+ "gunIci": [
+  {
+   "kanal": "TR724",
+   "baslik": "CEZAEVİNDE ÇOK NEŞELİYMİŞ! [SERBEST ATIŞ]",
+   "url": "https://www.youtube.com/watch?v=VWleZoNzd0E",
+   "zaman": "3 sa. önce",
+   "sure": "10:28",
+   "izlenme": "8,8 bin görüntüleme"
+  },
+  {
+   "kanal": "TR724",
+   "baslik": "Fidan'ı kızdıran ziyaret; Bilal, Kremlin'de... Bu tahliyelerden kimsenin haberi yok | Medyada Bugün",
+   "url": "https://www.youtube.com/watch?v=ate9xAFcUaA",
+   "zaman": "7 dk. önce yayınlandı",
+   "sure": "54:30",
+   "izlenme": "2,2 bin görüntüleme"
+  },
+  {
+   "kanal": "İsa Nurdoğdu",
+   "baslik": "Yapay Zekaya İşlerimizi Devretmeli miyiz?",
+   "url": "https://www.youtube.com/watch?v=12E2XMdz6us",
+   "zaman": "1 sa. önce",
+   "sure": "8:32",
+   "izlenme": "32 görüntüleme"
+  }
+ ]
 }
