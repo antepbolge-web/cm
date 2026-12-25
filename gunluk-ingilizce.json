@@ -1,39 +1,39 @@
 {
- "tarih": "2026-12-24",
- "konu": "Doctor",
- "seviye": "A2",
- "surum": "1798092375-c9bb",
- "cumleler": [
-  {
-   "tr": "Ateşim olduğu için doktoru aradım.",
-   "en": "I called the doctor because I had a fever.",
-   "alt": [
-    "i phoned the doctor because i had a fever",
-    "i called the doctor because i had fever",
-    "i called my doctor because i had a fever",
-    "because i had a fever i called the doctor"
-   ]
-  },
-  {
-   "tr": "Doktor her hastayı dikkatle dinler.",
-   "en": "The doctor listens to every patient carefully.",
-   "alt": [
-    "the doctor listens carefully to every patient",
-    "the doctor carefully listens to every patient",
-    "the doctor listens to each patient carefully",
-    "the doctor listens carefully to each patient"
-   ]
-  },
-  {
-   "tr": "Bu ilacı kahvaltıdan sonra alacağım.",
-   "en": "I will take this medicine after breakfast.",
-   "alt": [
-    "i'll take this medicine after breakfast",
-    "i am going to take this medicine after breakfast",
-    "i'm going to take this medicine after breakfast",
-    "after breakfast i will take this medicine",
-    "after breakfast i'll take this medicine"
-   ]
-  }
- ]
+  "tarih": "2026-12-25",
+  "konu": "Transport",
+  "seviye": "A1",
+  "surum": "1798178774-d808",
+  "cumleler": [
+    {
+      "tr": "Otobüs evimin yakınında durur.",
+      "en": "The bus stops near my house.",
+      "alt": [
+        "the bus stops near my home",
+        "the bus stops close to my house",
+        "the bus stops close to my home"
+      ]
+    },
+    {
+      "tr": "Bu sabah otobüsü kaçırdım.",
+      "en": "I missed the bus this morning.",
+      "alt": [
+        "this morning i missed the bus"
+      ]
+    },
+    {
+      "tr": "Yarın uçakla seyahat edeceğiz.",
+      "en": "We will travel by plane tomorrow.",
+      "alt": [
+        "we'll travel by plane tomorrow",
+        "tomorrow we will travel by plane",
+        "tomorrow we'll travel by plane",
+        "we will travel tomorrow by plane",
+        "we are going to travel by plane tomorrow",
+        "we're going to travel by plane tomorrow",
+        "tomorrow we are going to travel by plane",
+        "tomorrow we're going to travel by plane",
+        "we will travel by airplane tomorrow"
+      ]
+    }
+  ]
 }
