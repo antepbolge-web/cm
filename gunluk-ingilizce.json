@@ -1,38 +1,33 @@
 {
-  "tarih": "2026-12-25",
-  "konu": "Transport",
-  "seviye": "A1",
-  "surum": "1798178774-d808",
+  "tarih": "2026-12-26",
+  "konu": "Shopping",
+  "seviye": "A2",
+  "surum": "1798265176-13e8",
   "cumleler": [
     {
-      "tr": "Otobüs evimin yakınında durur.",
-      "en": "The bus stops near my house.",
+      "tr": "Bu mağaza akşam sekizde kapanır.",
+      "en": "This store closes at eight in the evening.",
       "alt": [
-        "the bus stops near my home",
-        "the bus stops close to my house",
-        "the bus stops close to my home"
+        "this shop closes at eight in the evening",
+        "this store closes at 8 pm",
+        "this shop closes at 8 pm"
       ]
     },
     {
-      "tr": "Bu sabah otobüsü kaçırdım.",
-      "en": "I missed the bus this morning.",
+      "tr": "Kız kardeşim geçen hafta ucuz ayakkabılar aldı.",
+      "en": "My sister bought cheap shoes last week.",
       "alt": [
-        "this morning i missed the bus"
+        "my sister got cheap shoes last week",
+        "last week my sister bought cheap shoes"
       ]
     },
     {
-      "tr": "Yarın uçakla seyahat edeceğiz.",
-      "en": "We will travel by plane tomorrow.",
+      "tr": "Yarın bu gömleği mağazaya iade edeceğim.",
+      "en": "I will return this shirt to the store tomorrow.",
       "alt": [
-        "we'll travel by plane tomorrow",
-        "tomorrow we will travel by plane",
-        "tomorrow we'll travel by plane",
-        "we will travel tomorrow by plane",
-        "we are going to travel by plane tomorrow",
-        "we're going to travel by plane tomorrow",
-        "tomorrow we are going to travel by plane",
-        "tomorrow we're going to travel by plane",
-        "we will travel by airplane tomorrow"
+        "i am going to return this shirt to the store tomorrow",
+        "i will take this shirt back to the store tomorrow",
+        "i will return this shirt to the shop tomorrow"
       ]
     }
   ]
