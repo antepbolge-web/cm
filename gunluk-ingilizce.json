@@ -1,34 +1,23 @@
 {
-  "tarih": "2026-12-26",
-  "konu": "Shopping",
+  "tarih": "2026-12-27",
+  "konu": "Daily routine",
   "seviye": "A2",
-  "surum": "1798265176-13e8",
+  "surum": "1798351577-5acd",
   "cumleler": [
     {
-      "tr": "Bu mağaza akşam sekizde kapanır.",
-      "en": "This store closes at eight in the evening.",
-      "alt": [
-        "this shop closes at eight in the evening",
-        "this store closes at 8 pm",
-        "this shop closes at 8 pm"
-      ]
+      "tr": "İşten sonra genellikle yarım saat yürürüm.",
+      "en": "I usually walk for half an hour after work.",
+      "alt": []
     },
     {
-      "tr": "Kız kardeşim geçen hafta ucuz ayakkabılar aldı.",
-      "en": "My sister bought cheap shoes last week.",
-      "alt": [
-        "my sister got cheap shoes last week",
-        "last week my sister bought cheap shoes"
-      ]
+      "tr": "Dün akşam yemekten sonra bulaşıkları yıkadım.",
+      "en": "I washed the dishes after dinner last night.",
+      "alt": []
     },
     {
-      "tr": "Yarın bu gömleği mağazaya iade edeceğim.",
-      "en": "I will return this shirt to the store tomorrow.",
-      "alt": [
-        "i am going to return this shirt to the store tomorrow",
-        "i will take this shirt back to the store tomorrow",
-        "i will return this shirt to the shop tomorrow"
-      ]
+      "tr": "Yarın işten önce odamı temizleyeceğim.",
+      "en": "I will clean my room before work tomorrow.",
+      "alt": []
     }
   ]
 }
