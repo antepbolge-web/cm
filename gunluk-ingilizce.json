@@ -1,22 +1,22 @@
 {
-  "tarih": "2026-12-27",
-  "konu": "Daily routine",
-  "seviye": "A2",
-  "surum": "1798351577-5acd",
+  "tarih": "2026-12-28",
+  "konu": "Phone call",
+  "seviye": "A1",
+  "surum": "1798437980-4151",
   "cumleler": [
     {
-      "tr": "İşten sonra genellikle yarım saat yürürüm.",
-      "en": "I usually walk for half an hour after work.",
+      "tr": "Her akşam annemi ararım.",
+      "en": "I call my mother every evening.",
       "alt": []
     },
     {
-      "tr": "Dün akşam yemekten sonra bulaşıkları yıkadım.",
-      "en": "I washed the dishes after dinner last night.",
+      "tr": "Dün arkadaşımla telefonda konuştum.",
+      "en": "I talked to my friend on the phone yesterday.",
       "alt": []
     },
     {
-      "tr": "Yarın işten önce odamı temizleyeceğim.",
-      "en": "I will clean my room before work tomorrow.",
+      "tr": "Dersten sonra seni arayacağım.",
+      "en": "I will call you after the lesson.",
       "alt": []
     }
   ]
