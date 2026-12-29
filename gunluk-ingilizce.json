@@ -1,22 +1,22 @@
 {
-  "tarih": "2026-12-28",
-  "konu": "Phone call",
-  "seviye": "A1",
-  "surum": "1798437980-4151",
+  "tarih": "2026-12-29",
+  "konu": "Market",
+  "seviye": "A2",
+  "surum": "1798524375-1588",
   "cumleler": [
     {
-      "tr": "Her akşam annemi ararım.",
-      "en": "I call my mother every evening.",
+      "tr": "Babam her cumartesi pazara gider.",
+      "en": "My father goes to the market every Saturday.",
       "alt": []
     },
     {
-      "tr": "Dün arkadaşımla telefonda konuştum.",
-      "en": "I talked to my friend on the phone yesterday.",
+      "tr": "Geçen hafta iki kilo portakal aldık.",
+      "en": "We bought two kilos of oranges last week.",
       "alt": []
     },
     {
-      "tr": "Dersten sonra seni arayacağım.",
-      "en": "I will call you after the lesson.",
+      "tr": "Akşam yemeği için pazardan balık alacağım.",
+      "en": "I will buy fish from the market for dinner.",
       "alt": []
     }
   ]
