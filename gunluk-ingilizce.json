@@ -1,22 +1,22 @@
 {
-  "tarih": "2026-12-29",
-  "konu": "Market",
-  "seviye": "A2",
-  "surum": "1798524375-1588",
+  "tarih": "2026-12-30",
+  "konu": "Restaurant",
+  "seviye": "A1",
+  "surum": "1798610780-2fd3",
   "cumleler": [
     {
-      "tr": "Babam her cumartesi pazara gider.",
-      "en": "My father goes to the market every Saturday.",
+      "tr": "Garson menüyü masamıza getirir.",
+      "en": "The waiter brings the menu to our table.",
       "alt": []
     },
     {
-      "tr": "Geçen hafta iki kilo portakal aldık.",
-      "en": "We bought two kilos of oranges last week.",
+      "tr": "Dün restoranda mercimek çorbası içtim.",
+      "en": "I had lentil soup at the restaurant yesterday.",
       "alt": []
     },
     {
-      "tr": "Akşam yemeği için pazardan balık alacağım.",
-      "en": "I will buy fish from the market for dinner.",
+      "tr": "Bu akşam pencerenin yanında oturacağız.",
+      "en": "We will sit by the window this evening.",
       "alt": []
     }
   ]
