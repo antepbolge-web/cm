@@ -1,22 +1,22 @@
 {
-  "tarih": "2026-12-30",
-  "konu": "Restaurant",
-  "seviye": "A1",
-  "surum": "1798610780-2fd3",
+  "tarih": "2026-12-31",
+  "konu": "Family",
+  "seviye": "A2",
+  "surum": "1798697188-4181",
   "cumleler": [
     {
-      "tr": "Garson menüyü masamıza getirir.",
-      "en": "The waiter brings the menu to our table.",
+      "tr": "Büyükannem her hafta sonu bize eski hikâyeler anlatır.",
+      "en": "My grandmother tells us old stories every weekend.",
       "alt": []
     },
     {
-      "tr": "Dün restoranda mercimek çorbası içtim.",
-      "en": "I had lentil soup at the restaurant yesterday.",
+      "tr": "Erkek kardeşim dün gece anne babamızı aradı.",
+      "en": "My brother called our parents last night.",
       "alt": []
     },
     {
-      "tr": "Bu akşam pencerenin yanında oturacağız.",
-      "en": "We will sit by the window this evening.",
+      "tr": "Yarın kahvaltıdan sonra amcamı ziyaret edeceğiz.",
+      "en": "We will visit my uncle after breakfast tomorrow.",
       "alt": []
     }
   ]
