@@ -1,22 +1,22 @@
 {
-  "tarih": "2026-12-31",
-  "konu": "Family",
-  "seviye": "A2",
-  "surum": "1798697188-4181",
+  "tarih": "2027-01-01",
+  "konu": "Weather",
+  "seviye": "A1",
+  "surum": "1798783582-2553",
   "cumleler": [
     {
-      "tr": "Büyükannem her hafta sonu bize eski hikâyeler anlatır.",
-      "en": "My grandmother tells us old stories every weekend.",
+      "tr": "Bugün hava çok güzel.",
+      "en": "The weather is very nice today.",
       "alt": []
     },
     {
-      "tr": "Erkek kardeşim dün gece anne babamızı aradı.",
-      "en": "My brother called our parents last night.",
+      "tr": "Geçen hafta şehrimizde kar yağdı.",
+      "en": "It snowed in our city last week.",
       "alt": []
     },
     {
-      "tr": "Yarın kahvaltıdan sonra amcamı ziyaret edeceğiz.",
-      "en": "We will visit my uncle after breakfast tomorrow.",
+      "tr": "Yarın sabah hava güneşli olacak.",
+      "en": "It will be sunny tomorrow morning.",
       "alt": []
     }
   ]
