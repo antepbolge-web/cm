@@ -1,22 +1,22 @@
 {
-  "tarih": "2027-01-01",
-  "konu": "Weather",
-  "seviye": "A1",
-  "surum": "1798783582-2553",
+  "tarih": "2027-01-02",
+  "konu": "At the doctor",
+  "seviye": "A2",
+  "surum": "1798869978-c977",
   "cumleler": [
     {
-      "tr": "Bugün hava çok güzel.",
-      "en": "The weather is very nice today.",
+      "tr": "Dün kötü bir baş ağrım vardı.",
+      "en": "I had a bad headache yesterday.",
       "alt": []
     },
     {
-      "tr": "Geçen hafta şehrimizde kar yağdı.",
-      "en": "It snowed in our city last week.",
+      "tr": "Doktor sizi saat onda görecek.",
+      "en": "The doctor will see you at ten.",
       "alt": []
     },
     {
-      "tr": "Yarın sabah hava güneşli olacak.",
-      "en": "It will be sunny tomorrow morning.",
+      "tr": "Bu ilacı günde iki kez alıyorum.",
+      "en": "I take this medicine twice a day.",
       "alt": []
     }
   ]
